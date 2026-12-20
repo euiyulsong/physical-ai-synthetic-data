@@ -228,3 +228,6 @@ results/
   synthesis_plan.json, synthetic_manifest.csv
   samples/             # 예시 그림과 샘플 클립
 ```
+
+## 웹사이트
+https://claude.ai/artifact/KiWpW1ogfJmF5vUchJQKzS
