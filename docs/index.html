@@ -85,6 +85,7 @@
   <div class="wrap">
     <a href="#summary">요약</a>
     <a href="#setup">실험 설정</a>
+    <a href="#vla">3. VLA action 예측</a>
     <a href="#zs">0. zero-shot</a>
     <a href="#exp1">1. 합성 품질</a>
     <a href="#exp2">2. real vs synth 학습</a>
@@ -111,6 +112,7 @@
     <li><strong>zero-shot CLIP은 phase를 구분하지 못합니다.</strong> 다수 클래스 쏠림을 제외하면 chance 수준이며, supervised 대비 약 49%p 낮습니다.</li>
     <li><strong>합성 클립은 움직임이 실제보다 약 3.7배 크고 시간 일관성이 낮습니다.</strong> 로봇 팔의 형태와 색이 프레임 사이에서 바뀌는 아티팩트가 자주 보입니다.</li>
   </ul>
+  <div class="callout"><strong>가장 중요한 결과(action 예측).</strong> 다음 action을 직접 예측하는 SmolVLA를 실제 데이터로 파인튜닝하면, 현재 자세를 그대로 유지하는 기준선보다 다음 action 오차가 23%, 50스텝 chunk 오차가 48% 작습니다. zero-shot SmolVLA는 기준선보다 나쁩니다. 아래 섹션 3 참고. 이 결과는 오프라인 지표이며 실제 로봇 성공률은 측정하지 않았습니다.</div>
   <div class="callout warn"><strong>해석의 범위.</strong> 이 실험은 작은 규모(1,000장, 3 epoch, 3 seed)이고 월드모델은 Cosmos 대신 Wan2.2-TI2V-5B로 대체했습니다. 따라서 "합성 데이터는 무용하다"가 아니라, <em>이 설정에서는 도움을 확인하지 못했다</em>는 결과입니다.</div>
 </section>
 
@@ -131,8 +133,41 @@
   </ul>
 </section>
 
+<section id="vla">
+  <h2>3. VLA로 다음 action 예측 (파인튜닝 vs zero-shot)</h2>
+  <p class="sub">앞의 실험 0–2는 phase 분류였습니다. 실제 목표인 "다음 action 선택"에 더 가까운 지표로, 최신 소형 VLA인 <strong>SmolVLA</strong>(<code>lerobot/smolvla_base</code>, SmolVLM2-500M 기반, action chunk 50)를 측정했습니다. 입력은 top·wrist 카메라, 관절 상태, 과제 문장입니다.</p>
+  <ul>
+    <li><strong>파인튜닝:</strong> 실제 에피소드 0–34(13,641 프레임), batch 32, 8,000 step (RTX 4090, 약 66분)</li>
+    <li><strong>평가:</strong> held-out 에피소드 35–49, 5프레임 간격, 미래 50스텝이 모두 있는 1,058 프레임. 각 프레임에서 chunk 50개를 예측해 정답과 비교</li>
+  </ul>
+
+  <table>
+    <thead><tr><th>설정</th><th class="num">첫 step MAE</th><th class="num">chunk MAE (50)</th><th class="num">chunk MSE</th></tr></thead>
+    <tbody>
+      <tr><td><strong>SmolVLA 파인튜닝 (실제 0–34)</strong></td><td class="num"><strong>1.23</strong></td><td class="num"><strong>4.56</strong></td><td class="num"><strong>62.3</strong></td></tr>
+      <tr><td>상태 복사 (a_t = s_t, 모델 없음)</td><td class="num">1.60</td><td class="num">8.81</td><td class="num">229.3</td></tr>
+      <tr><td>zero-shot SmolVLA (<code>lerobot/smolvla_base</code>)</td><td class="num">3.46</td><td class="num">12.68</td><td class="num">330.0</td></tr>
+      <tr><td>학습 데이터 평균 action (모델 없음)</td><td class="num">16.79</td><td class="num">16.79</td><td class="num">514.4</td></tr>
+    </tbody>
+  </table>
+
+  <h3>첫 step 관절별 MAE (파인튜닝 vs 상태 복사)</h3>
+  <div class="bars">
+    <div class="bar-row"><div>관절 1</div><div class="bar-track"><div class="bar-fill" style="width:36%;background:var(--real)"></div></div><div class="bar-val">0.91 / 1.55</div></div>
+    <div class="bar-row"><div>관절 2</div><div class="bar-track"><div class="bar-fill" style="width:67%;background:var(--real)"></div></div><div class="bar-val">1.68 / 2.23</div></div>
+    <div class="bar-row"><div>관절 3</div><div class="bar-track"><div class="bar-fill" style="width:57%;background:var(--real)"></div></div><div class="bar-val">1.42 / 1.73</div></div>
+    <div class="bar-row"><div>관절 4</div><div class="bar-track"><div class="bar-fill" style="width:41%;background:var(--real)"></div></div><div class="bar-val">1.03 / 1.37</div></div>
+    <div class="bar-row"><div>관절 5</div><div class="bar-track"><div class="bar-fill" style="width:48%;background:var(--synth)"></div></div><div class="bar-val">1.19 / 0.97</div></div>
+    <div class="bar-row"><div>그리퍼</div><div class="bar-track"><div class="bar-fill" style="width:47%;background:var(--real)"></div></div><div class="bar-val">1.17 / 1.73</div></div>
+  </div>
+  <p class="legend">막대는 파인튜닝 MAE(축 최대 2.5). 주황색은 파인튜닝이 상태 복사보다 나쁜 관절(관절 5)이고, 나머지는 파인튜닝이 더 낮습니다.</p>
+
+  <div class="callout"><strong>해석.</strong> 파인튜닝한 VLA는 상태 복사 기준선보다 다음 action을 더 잘 맞히고, 미래 50스텝에서 차이가 더 큽니다. zero-shot SmolVLA는 기준선보다 나쁩니다. 이 데이터의 관절 분포와 맞지 않기 때문입니다.</div>
+  <div class="callout warn"><strong>주의.</strong> 단일 seed, 단일 분할(15 에피소드)입니다. 성공률은 측정하지 않았습니다(시뮬레이터나 실로봇이 없음). <code>lerobot/smolvla_base</code>가 이 데이터셋으로 사전학습되었을 가능성이 있어, zero-shot이 "보지 않은 데이터" 기준이 아닐 수 있습니다. <strong>합성 데이터는 이번 실험에 포함되지 않았습니다.</strong> 합성 클립에는 action 라벨이 없어서, 쓰려면 inverse dynamics 모델로 pseudo-action을 먼저 만들어야 합니다.</div>
+</section>
+
 <section id="zs">
-  <h2>0. Zero-shot 기준선</h2>
+  <h2>0. Zero-shot 기준선 (CLIP, phase 분류)</h2>
   <p class="sub">학습 없이 CLIP ViT-B/32(<code>laion2b_s34b_b79k</code>)가 텍스트 프롬프트만으로 phase를 맞히는지 확인했습니다. 실험 2와 <strong>같은 held-out 테스트 프레임 1,198장</strong>(에피소드 35–49, 5프레임 간격)을 사용했습니다.</p>
 
   <table>
@@ -265,7 +300,9 @@ python extract_frames.py        # 240x320 프레임 캐시
 python gen_synthetic.py         # 실험 1: 100 클립 생성 (약 50분, RTX 4090)
 python eval_synth_quality.py    # 실험 1 품질 지표
 python train_eval.py            # 실험 2: real / synth / real+synth x 3 seed
-python zero_shot_eval.py        # 실험 0: CLIP zero-shot</code></pre>
+python zero_shot_eval.py        # 실험 0: CLIP zero-shot
+python vla_eval.py --policy ../work/vla/smolvla_real/checkpoints/last/pretrained_model --name finetuned_real_smolvla   # 실험 3
+python vla_eval.py --policy lerobot/smolvla_base --name zeroshot_smolvla</code></pre>
 </section>
 
 </main>

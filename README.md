@@ -10,7 +10,8 @@ GPU는 RTX 4090 1장, 학습은 데이터 1,000개 / batch size 1 기준입니�
 |---|---|
 | 1. 합성 클립 품질 | 움직임은 실제의 약 3.7배로 크고, 시간 일관성은 낮습니다(0.945 vs 0.972). 프레임마다 로봇 팔 형태/색이 바뀌는 아티팩트가 자주 보입니다. CLIP 기반 phase 판별은 실제·합성 모두 무작위 수준이라 이 지표로는 품질을 판단하기 어렵습니다. |
 | 2. real vs synthetic 학습 (1,000장, bs=1, 3 seed) | **real 93.0% ± 1.6** / **synthetic 87.6% ± 0.4** / **real+synthetic 93.3% ± 2.0** (acc). 합성만으로는 약 5%p 낮고, real에 합성을 더해도 차이는 +0.3%p로 seed 분산 안에 있어 **유의미한 상승은 확인되지 않았습니다.** |
-| 0. zero-shot (CLIP ViT-B/32, 학습 없음) | held-out 테스트셋 정확도 **generic 프롬프트 20.9%**, **프롬프트 앙상블 44.0%** (다수 클래스 기준선 47.3%, chance 33.3%). 앙상블도 balanced accuracy는 31.8%로 chance 수준이며, 대부분 `approach`로 예측합니다. **학습 없이는 phase를 구분하지 못합니다.** |
+| **3. action 예측: SmolVLA 파인튜닝 (실제 데이터만, held-out 15 에피소드)** | 다음 action 첫 step MAE **1.23** (상태 복사 1.60, zero-shot SmolVLA 3.46). 50-step chunk MAE **4.56** (상태 복사 8.81, zero-shot 12.68). 상태 복사 대비 첫 step −23%, chunk −48%. 자세한 내용은 실험 3 참고. |
+| 0. zero-shot (CLIP ViT-B/32, 학습 없음, phase 분류) | held-out 테스트셋 정확도 **generic 프롬프트 20.9%**, **프롬프트 앙상블 44.0%** (다수 클래스 기준선 47.3%, chance 33.3%). 앙상블도 balanced accuracy는 31.8%로 chance 수준이며, 대부분 `approach`로 예측합니다. **학습 없이는 phase를 구분하지 못합니다.** |
 
 ## 실험 0: zero-shot 기준선 (`src/zero_shot_eval.py` → `results/zero_shot_results.json`)
 
@@ -130,6 +131,47 @@ seed별 원본 수치: [`results/exp2_results.json`](results/exp2_results.json),
 - **규모**: 1,000장, 3 epoch, seed 3개로 작은 실험입니다. 차이가 작은 경우(real vs real+synth)는 더 많은 seed가 필요합니다.
 - **phase 라벨 근사**: 그리퍼 신호 기반 자동 라벨이라 경계 프레임에 오차가 있을 수 있습니다.
 
+## 실험 3: SmolVLA 파인튜닝 vs zero-shot (action 예측)
+
+실험 0–2의 phase 분류는 "다음 action을 고르는 능력"의 대리 지표일 뿐입니다. 그래서 실제 목표에 가까운 **action 예측**을 직접 측정했습니다.
+
+- **모델**: [`lerobot/smolvla_base`](https://huggingface.co/lerobot/smolvla_base) (SmolVLA, SmolVLM2-500M 기반 소형 VLA, action chunk 50). 입력은 top + wrist 카메라, 관절 상태, 과제 문장("Pick up the cube and place it in the box.")입니다.
+- **파인튜닝**: `lerobot-train`, 에피소드 0–34(13,641 프레임), batch 32, 8,000 step (약 66분, RTX 4090 1장), 나머지 설정은 기본값. 카메라 3번은 빈 카메라로 채웠습니다(`--policy.empty_cameras=1`).
+- **평가**: held-out 에피소드 35–49, 5프레임 간격, 미래 50스텝이 모두 있는 **1,058 프레임**. 각 프레임에서 action chunk 50개를 예측하고 정답과 비교합니다 (`src/vla_eval.py`).
+- **지표**: 첫 step MAE(다음 action), 50-step chunk MAE/MSE. 단위는 데이터셋 원본 action 단위입니다.
+
+| 설정 | 첫 step MAE | chunk MAE (50) | chunk MSE |
+|---|---|---|---|
+| **SmolVLA 파인튜닝 (실제 0–34)** | **1.23** | **4.56** | **62.3** |
+| 상태 복사 (a_t = s_t, 모델 없음) | 1.60 | 8.81 | 229.3 |
+| zero-shot SmolVLA (`lerobot/smolvla_base`) | 3.46 | 12.68 | 330.0 |
+| 학습 데이터 평균 action (모델 없음) | 16.79 | 16.79 | 514.4 |
+
+- 첫 step 관절별 MAE (파인튜닝 / 상태 복사): [0.91 / 1.55], [1.68 / 2.23], [1.42 / 1.73], [1.03 / 1.37], [1.19 / 0.97], [1.17 / 1.73]. 5번째 관절(손목 회전으로 보임)만 상태 복사가 더 낫습니다.
+- 결과 파일: [`results/vla_finetuned_real_smolvla.json`](results/vla_finetuned_real_smolvla.json), [`results/vla_zeroshot_smolvla.json`](results/vla_zeroshot_smolvla.json)
+
+**해석**
+- 파인튜닝한 VLA는 "현재 자세를 그대로 유지"하는 기준선보다 다음 action을 더 잘 맞힙니다. 미래 50스텝을 예측하는 능력의 차이가 더 큽니다.
+- zero-shot SmolVLA는 상태 복사보다 나쁩니다. 이 로봇 데이터의 관절 분포와 맞지 않기 때문입니다. 베이스 체크포인트의 정규화 통계는 이 데이터셋과 키가 달라서, 평가에서는 이 데이터셋의 통계를 사용했습니다.
+- **이 결과는 오프라인, open-loop 지표입니다.** 실제 로봇이나 시뮬레이터에서 성공률을 측정하지 않았으므로, pick-and-place 성공 여부는 아직 확인되지 않았습니다.
+
+**주의할 점**
+- 단일 seed, 단일 분할(held-out 15 에피소드)입니다. seed별 분산을 측정하지 않았습니다.
+- `lerobot/smolvla_base`는 SO-100 커뮤니티 데이터로 사전학습되었을 가능성이 있습니다. 이 데이터셋(`svla_so100_pickplace`)이 사전학습 데이터에 포함되었는지 확인하지 못했습니다. 그렇다면 zero-shot 결과는 "보지 않은 데이터" 기준이 아닙니다.
+- **이번 실험에는 합성 데이터를 넣지 않았습니다.** 월드모델 합성 클립에는 action 라벨이 없어서, 합성 데이터를 action 학습에 쓰려면 inverse dynamics 모델(IDM)로 pseudo-action을 먼저 만들어야 합니다. 이것이 다음 단계입니다.
+
+**재현**
+```bash
+pip uninstall -y torchcodec   # 로컬 ffmpeg 라이브러리와 충돌하므로 pyav 백엔드를 사용
+lerobot-train --policy.path=lerobot/smolvla_base --policy.empty_cameras=1 --policy.device=cuda \
+  --dataset.repo_id=lerobot/svla_so100_pickplace --dataset.root=<DATA> \
+  --dataset.episodes="[0,...,34]" \
+  --rename_map='{"observation.images.top":"observation.images.camera1","observation.images.wrist":"observation.images.camera2"}' \
+  --steps=8000 --batch_size=32 --output_dir=work/vla/smolvla_real
+cd src && python vla_eval.py --policy ../work/vla/smolvla_real/checkpoints/last/pretrained_model --name finetuned_real_smolvla
+python vla_eval.py --policy lerobot/smolvla_base --name zeroshot_smolvla
+```
+
 ## 관련 연구 (리서치 요약)
 
 이 실험과 같은 질문(월드모델 합성 영상이 로봇 학습에 도움이 되는가)을 다룬 최근 연구입니다. 아래 수치는 논문 요약 검색 결과이며, 원문을 직접 대조하지는 않았습니다.
@@ -162,6 +204,7 @@ python gen_synthetic.py         # 실험 1: 100 클립 생성 (약 50분, RTX 40
 python eval_synth_quality.py    # 실험 1 품질 지표
 python train_eval.py            # 실험 2: real / synth / real+synth × 3 seed
 python zero_shot_eval.py        # 실험 0: CLIP zero-shot (held-out 테스트셋 + 합성)
+# 실험 3: SmolVLA 파인튜닝 및 평가 (위 실험 3 섹션의 lerobot-train 명령)
 ```
 
 경로(`/home/euiyul/...`)는 로컬 환경 기준이라 `src/common.py`에서 수정하면 됩니다. 대용량 산출물(프레임, 모델, 원본 영상)은 git에 포함하지 않았습니다.
@@ -177,8 +220,11 @@ src/
   eval_synth_quality.py# 실험 1: 품질 지표
   train_eval.py        # 실험 2: 학습/평가
   zero_shot_eval.py    # 실험 0: CLIP zero-shot 기준선
+  vla_eval.py          # 실험 3: SmolVLA action 예측 평가 (파인튜닝 / zero-shot / 기준선)
+docs/                  # 프로젝트 웹사이트 (GitHub Pages)
 results/
   exp1_quality.json, exp2_results.json, exp2_summary.csv, zero_shot_results.json
+  vla_finetuned_real_smolvla.json, vla_zeroshot_smolvla.json
   synthesis_plan.json, synthetic_manifest.csv
   samples/             # 예시 그림과 샘플 클립
 ```

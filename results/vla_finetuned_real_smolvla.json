@@ -1,0 +1,87 @@
+{
+ "name": "finetuned_real_smolvla",
+ "policy": "../work/vla/smolvla_real/checkpoints/last/pretrained_model",
+ "n_eval_frames": 1058,
+ "eval_episodes": [
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49
+ ],
+ "chunk_size": 50,
+ "units": "dataset action units (raw)",
+ "model": {
+  "first_step_mae": 1.2321490515082154,
+  "first_step_mae_per_dim": [
+   0.906,
+   1.683,
+   1.415,
+   1.032,
+   1.187,
+   1.17
+  ],
+  "chunk_mae": 4.563980958095195,
+  "chunk_mae_per_dim": [
+   4.28,
+   6.763,
+   4.851,
+   4.261,
+   3.997,
+   3.23
+  ],
+  "chunk_mse": 62.31992800479171
+ },
+ "baseline_copy_state": {
+  "first_step_mae": 1.5962747313415546,
+  "first_step_mae_per_dim": [
+   1.547,
+   2.228,
+   1.727,
+   1.373,
+   0.973,
+   1.73
+  ],
+  "chunk_mae": 8.810842484924391,
+  "chunk_mae_per_dim": [
+   11.232,
+   14.42,
+   8.342,
+   8.299,
+   4.914,
+   5.658
+  ],
+  "chunk_mse": 229.2859581916914
+ },
+ "baseline_mean_action": {
+  "first_step_mae": 16.786140336599203,
+  "first_step_mae_per_dim": [
+   19.061,
+   30.181,
+   15.886,
+   14.77,
+   12.247,
+   8.573
+  ],
+  "chunk_mae": 16.791022540480355,
+  "chunk_mae_per_dim": [
+   19.114,
+   30.247,
+   15.862,
+   14.757,
+   12.183,
+   8.583
+  ],
+  "chunk_mse": 514.4364057179581
+ }
+}
