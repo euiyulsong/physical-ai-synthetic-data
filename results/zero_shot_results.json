@@ -1,0 +1,149 @@
+{
+ "model": "open_clip ViT-B-32 / laion2b_s34b_b79k",
+ "eval_set": "held-out episodes 35-49, every 5th frame (same as exp2)",
+ "n_test": 1198,
+ "test_class_counts": {
+  "approach": 567,
+  "transport": 280,
+  "release": 351
+ },
+ "baselines_test": {
+  "chance_acc": 0.3333333333333333,
+  "majority_class_acc": 0.4732888146911519,
+  "majority_class": "approach"
+ },
+ "zero_shot_real_test": {
+  "generic_prompt": {
+   "acc": 0.20868113522537562,
+   "macro_f1": 0.19458577681108746,
+   "balanced_acc": 0.2690690996246552,
+   "per_class_recall": {
+    "approach": 0.04409171075837742,
+    "transport": 0.6035714285714285,
+    "release": 0.15954415954415954
+   },
+   "confusion_matrix": [
+    [
+     25,
+     486,
+     56
+    ],
+    [
+     77,
+     169,
+     34
+    ],
+    [
+     66,
+     229,
+     56
+    ]
+   ],
+   "pred_distribution": [
+    168,
+    884,
+    146
+   ]
+  },
+  "prompt_ensemble": {
+   "acc": 0.43989983305509184,
+   "macro_f1": 0.23310493662378814,
+   "balanced_acc": 0.3181341292452403,
+   "per_class_recall": {
+    "approach": 0.9029982363315696,
+    "transport": 0.04285714285714286,
+    "release": 0.008547008547008548
+   },
+   "confusion_matrix": [
+    [
+     512,
+     35,
+     20
+    ],
+    [
+     250,
+     12,
+     18
+    ],
+    [
+     348,
+     0,
+     3
+    ]
+   ],
+   "pred_distribution": [
+    1110,
+    47,
+    41
+   ]
+  }
+ },
+ "zero_shot_synthetic": {
+  "n": 1000,
+  "generic_prompt": {
+   "acc": 0.325,
+   "macro_f1": 0.2830615022995087,
+   "balanced_acc": 0.327688651218063,
+   "per_class_recall": {
+    "approach": 0.058823529411764705,
+    "transport": 0.603030303030303,
+    "release": 0.3212121212121212
+   },
+   "confusion_matrix": [
+    [
+     20,
+     241,
+     79
+    ],
+    [
+     24,
+     199,
+     107
+    ],
+    [
+     24,
+     200,
+     106
+    ]
+   ],
+   "pred_distribution": [
+    68,
+    640,
+    292
+   ]
+  },
+  "prompt_ensemble": {
+   "acc": 0.349,
+   "macro_f1": 0.32581576061682355,
+   "balanced_acc": 0.34723707664884135,
+   "per_class_recall": {
+    "approach": 0.5235294117647059,
+    "transport": 0.13333333333333333,
+    "release": 0.38484848484848483
+   },
+   "confusion_matrix": [
+    [
+     178,
+     35,
+     127
+    ],
+    [
+     126,
+     44,
+     160
+    ],
+    [
+     175,
+     28,
+     127
+    ]
+   ],
+   "pred_distribution": [
+    479,
+    107,
+    414
+   ]
+  }
+ },
+ "reference_exp2_supervised_real_acc": 0.93
+}

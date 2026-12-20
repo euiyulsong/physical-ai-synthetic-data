@@ -10,6 +10,31 @@ GPU는 RTX 4090 1장, 학습은 데이터 1,000개 / batch size 1 기준입니�
 |---|---|
 | 1. 합성 클립 품질 | 움직임은 실제의 약 3.7배로 크고, 시간 일관성은 낮습니다(0.945 vs 0.972). 프레임마다 로봇 팔 형태/색이 바뀌는 아티팩트가 자주 보입니다. CLIP 기반 phase 판별은 실제·합성 모두 무작위 수준이라 이 지표로는 품질을 판단하기 어렵습니다. |
 | 2. real vs synthetic 학습 (1,000장, bs=1, 3 seed) | **real 93.0% ± 1.6** / **synthetic 87.6% ± 0.4** / **real+synthetic 93.3% ± 2.0** (acc). 합성만으로는 약 5%p 낮고, real에 합성을 더해도 차이는 +0.3%p로 seed 분산 안에 있어 **유의미한 상승은 확인되지 않았습니다.** |
+| 0. zero-shot (CLIP ViT-B/32, 학습 없음) | held-out 테스트셋 정확도 **generic 프롬프트 20.9%**, **프롬프트 앙상블 44.0%** (다수 클래스 기준선 47.3%, chance 33.3%). 앙상블도 balanced accuracy는 31.8%로 chance 수준이며, 대부분 `approach`로 예측합니다. **학습 없이는 phase를 구분하지 못합니다.** |
+
+## 실험 0: zero-shot 기준선 (`src/zero_shot_eval.py` → `results/zero_shot_results.json`)
+
+실험 2의 supervised 모델이 학습 없이 얼마나 되는지 보기 위한 기준선입니다. 실험 2와 **같은 평가 프레임**(held-out 에피소드 35–49, 5프레임 간격, n=1,198)을 사용합니다.
+
+- **모델**: `open_clip` ViT-B-32, `laion2b_s34b_b79k` (학습 없이 이미지–텍스트 유사도만으로 분류)
+- **프롬프트**
+  - `generic`: phase당 문장 1개 (`A photo of a robot arm reaching toward a cube on a table` 등)
+  - `ensemble`: phase당 문장 6개를 임베딩 평균 (CLIP 표준 프롬프트 앙상블)
+
+| 설정 | Accuracy | Macro-F1 | Balanced acc | 예측 분포 (approach / transport / release) |
+|---|---|---|---|---|
+| 기준: chance | 0.333 | – | 0.333 | – |
+| 기준: 다수 클래스(`approach`) 항상 예측 | 0.473 | – | – | – |
+| zero-shot, generic | 0.209 | 0.195 | 0.269 | 168 / **884** / 146 |
+| zero-shot, ensemble | 0.440 | 0.233 | 0.318 | **1110** / 47 / 41 |
+| **참고: supervised real (실험 2, 3 seed 평균)** | **0.930** | **0.919** | – | – |
+
+- **해석**
+  - generic 프롬프트는 chance보다 낮습니다. 대부분 `transport`로 예측합니다(74%).
+  - 앙상블의 acc 0.440은 다수 클래스 쏠림에서 나온 값입니다. `approach` recall 0.90, `transport` 0.04, `release` 0.01이라 실질적으로 phase를 구분하지 못합니다.
+  - 합성 데이터(실험 1 프레임, 의도한 phase 라벨)에서도 zero-shot은 generic 0.325 / ensemble 0.349로 chance 수준입니다. 실험 1의 CLIP 값(0.325)과 generic 기준으로 재현됩니다.
+  - 결론: CLIP 임베딩은 "큐브를 쥐고 있는지", "그리퍼가 열려 있는지" 같은 세밀한 상태를 텍스트 프롬프트로 구분하지 못합니다. supervised 학습(실험 2)과의 격차는 약 49%p입니다.
+- 한계: CLIP 한 모델만 측정했습니다. 다른 VLM(zero-shot 로봇 추론 모델 등)을 쓰면 결과가 달라질 수 있습니다. 프롬프트도 사람이 작성한 6개 템플릿뿐이라 탐색 범위가 좁습니다.
 
 ## 실험 설정
 
@@ -101,9 +126,27 @@ seed별 원본 수치: [`results/exp2_results.json`](results/exp2_results.json),
 - **월드모델 교체**: 공식 Cosmos는 gated라 Wan2.2-TI2V-5B로 대체했습니다. 로봇 특화 월드모델(Cosmos 등)의 결과와는 다를 수 있습니다.
 - **액션 조건 없음**: 텍스트+첫 프레임 조건 생성이라 로봇 action 라벨을 합성 데이터에 붙이지 못했습니다. 그래서 downstream 과제를 action 회귀가 아니라 **phase 분류**로 설정했습니다.
 - **합성 라벨 = 의도한 phase**: 실제로 생성된 프레임이 그 phase를 보이는지 검증하지 않았습니다. 학습된 분류기로 합성 프레임의 라벨 일치율을 측정하는 것이 다음 단계입니다.
-- **CLIP 지표의 한계**: 이 과제에서는 phase를 구분하지 못해 결론에 쓰지 않았습니다.
+- **CLIP 지표의 한계**: 이 과제에서는 phase를 구분하지 못해 결론에 쓰지 않았습니다. 실험 0에서 held-out 테스트셋 기준으로 다시 측정했고, 여전히 chance 수준입니다.
 - **규모**: 1,000장, 3 epoch, seed 3개로 작은 실험입니다. 차이가 작은 경우(real vs real+synth)는 더 많은 seed가 필요합니다.
 - **phase 라벨 근사**: 그리퍼 신호 기반 자동 라벨이라 경계 프레임에 오차가 있을 수 있습니다.
+
+## 관련 연구 (리서치 요약)
+
+이 실험과 같은 질문(월드모델 합성 영상이 로봇 학습에 도움이 되는가)을 다룬 최근 연구입니다. 아래 수치는 논문 요약 검색 결과이며, 원문을 직접 대조하지는 않았습니다.
+
+| 연구 | 방법 | 보고된 결과 / 시사점 |
+|---|---|---|
+| [DreamGen (NVIDIA, 2025, arXiv 2505.12705)](https://arxiv.org/abs/2505.12705) | 비디오 월드모델(Wan2.1 기반) 파인튜닝 → 롤아웃 생성 → pseudo-action 라벨링 → 정책 학습 | 합성 데이터 규모와 정책 성능이 log-linear 관계. 단일 환경 pick-and-place 기준 |
+| [NVIDIA Isaac GR00T-Dreams / GR00T N1.5](https://developer.nvidia.com/blog/r2d2-training-generalist-robots-with-nvidia-research-workflows-and-world-foundation-models/) | DreamGen을 제품화한 합성 궤적 생성 블루프린트, Cosmos-Predict2 적용 | 실제·시뮬·합성 데이터를 섞어 VLM을 학습 |
+| [Interactive World Simulator (arXiv 2603.08546)](https://arxiv.org/pdf/2603.08546v1) | 실제 상호작용 데이터로 action-conditioned 영상 모델 학습 | 생성 데이터만으로 실제 데이터 학습과 비슷한 성능, 시뮬레이터 점수와 실로봇 점수가 강한 상관 |
+| [EMMA / DreamTransfer (arXiv 2509.22407)](https://arxiv.org/html/2509.22407v1) | 생성 기반 시각 전이로 외형 다양성 확장 | 보지 못한 외형에서 실제 데이터만 학습한 경우보다 큰 상대 성공률 향상 보고 |
+| [ComSim (arXiv 2604.11386)](https://arxiv.org/pdf/2604.11386) | 시뮬 영상을 실제 분포로 변환하는 신경 단계 추가 | 단순 혼합은 sim-to-real 격차 때문에 도움이 안 되는 경우가 많다고 지적 |
+| [World Models for Robotic Manipulation: A Survey (arXiv 2606.00113)](https://arxiv.org/pdf/2606.00113) | 서베이 | 주요 실패 모드는 **행동 불일치(action inconsistency)**. 생성 영상은 시뮬 재생 등으로 검증이 필요하다는 방향 |
+
+**이 실험과의 차이와 시사점**
+- 위 연구들은 대부분 **action-conditioned 또는 pseudo-action 라벨**로 정책(action 예측)을 학습합니다. 이 실험은 텍스트 + 첫 프레임 조건(action 조건 없음)이고, 과제도 **phase 분류**입니다. 즉 라벨 신뢰도 문제가 더 직접적으로 드러날 수 있습니다.
+- 실험 1에서 본 "프롬프트가 의도한 상태(큐브 파지 등)를 안 보여주는 클립"은 DreamGen 계열 연구가 말하는 **action/상태 불일치 실패**와 같은 종류입니다. 생성 후 검증(예: 학습된 분류기로 합성 프레임 라벨 일치율 측정)이 필요합니다.
+- 월드모델 교체(Cosmos 대신 Wan2.2) 때문에 직접 비교는 어렵습니다. 같은 맥락에서 "합성 데이터가 도움이 된다"는 결과가 나온 연구도 있으므로, 이 실험의 음성 결과는 **이 설정(1,000장, 텍스트 조건, 3 seed)에 한정된 결론**으로 읽어야 합니다.
 
 ## 재현 방법
 
@@ -118,6 +161,7 @@ python extract_frames.py        # 240x320 프레임 캐시 (work/, git 제외)
 python gen_synthetic.py         # 실험 1: 100 클립 생성 (약 50분, RTX 4090)
 python eval_synth_quality.py    # 실험 1 품질 지표
 python train_eval.py            # 실험 2: real / synth / real+synth × 3 seed
+python zero_shot_eval.py        # 실험 0: CLIP zero-shot (held-out 테스트셋 + 합성)
 ```
 
 경로(`/home/euiyul/...`)는 로컬 환경 기준이라 `src/common.py`에서 수정하면 됩니다. 대용량 산출물(프레임, 모델, 원본 영상)은 git에 포함하지 않았습니다.
@@ -132,8 +176,9 @@ src/
   gen_synthetic.py     # 실험 1: 월드모델 합성
   eval_synth_quality.py# 실험 1: 품질 지표
   train_eval.py        # 실험 2: 학습/평가
+  zero_shot_eval.py    # 실험 0: CLIP zero-shot 기준선
 results/
-  exp1_quality.json, exp2_results.json, exp2_summary.csv
+  exp1_quality.json, exp2_results.json, exp2_summary.csv, zero_shot_results.json
   synthesis_plan.json, synthetic_manifest.csv
   samples/             # 예시 그림과 샘플 클립
 ```

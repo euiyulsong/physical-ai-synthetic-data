@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physical AI: 월드모델 합성 데이터 실험</title>
+<meta name="claude:search" content="Research write-up of a small experiment on whether world-model generated robot videos help train a pick-and-place phase classifier. Shows real vs synthetic vs mixed training accuracy, a CLIP zero-shot baseline, clip quality metrics, sample videos and related work. Also called a robotics synthetic data report or world model data study.">
+<style>
+  :root {
+    --bg: #fafaf7; --fg: #1d1d1b; --muted: #6b6b66; --line: #e3e2dc; --card: #ffffff;
+    --real: #2f6f73; --synth: #c0632b; --mix: #6a4c93; --zs: #8a8a84; --accent: #2f6f73;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif;
+    line-height: 1.65; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 22px; }
+  header.hero { padding: 64px 0 36px; border-bottom: 1px solid var(--line); }
+  .eyebrow { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+  h1 { font-size: 36px; line-height: 1.25; margin: 10px 0 14px; }
+  .lede { font-size: 18px; color: #333; max-width: 760px; margin: 0; }
+  .meta { margin-top: 18px; font-size: 14px; color: var(--muted); }
+  .meta a { color: var(--accent); }
+  nav.toc { position: sticky; top: 0; background: rgba(250,250,247,.94); backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line); z-index: 5; }
+  nav.toc .wrap { display: flex; gap: 18px; overflow-x: auto; padding-top: 12px; padding-bottom: 12px; font-size: 14px; }
+  nav.toc a { color: var(--muted); text-decoration: none; white-space: nowrap; }
+  nav.toc a:hover { color: var(--fg); }
+  section { padding: 44px 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: 0; }
+  h2 { font-size: 24px; margin: 0 0 6px; }
+  h3 { font-size: 17px; margin: 26px 0 8px; }
+  .sub { color: var(--muted); margin: 0 0 22px; font-size: 15px; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 22px 0 6px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+  .card .k { font-size: 13px; color: var(--muted); }
+  .card .v { font-size: 30px; font-weight: 700; margin-top: 2px; }
+  .card .d { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .callout { background: #f1f6f5; border-left: 4px solid var(--accent); padding: 14px 18px; border-radius: 6px; margin: 18px 0; }
+  .callout.warn { background: #fbf3ec; border-color: var(--synth); }
+  table { width: 100%; border-collapse: collapse; background: var(--card); font-size: 14.5px; margin: 10px 0 6px; }
+  th, td { text-align: left; padding: 9px 11px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: #f2f1ec; font-weight: 600; font-size: 13.5px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .bars { margin: 10px 0 4px; }
+  .bar-row { display: grid; grid-template-columns: 210px 1fr 74px; align-items: center; gap: 12px; margin: 9px 0; font-size: 14.5px; }
+  .bar-track { background: #ecebe6; height: 22px; border-radius: 4px; position: relative; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 4px; }
+  .bar-val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .bar-err { position: absolute; top: 0; height: 100%; background: rgba(0,0,0,.25); }
+  .chance { position: absolute; top: -4px; bottom: -4px; width: 0; border-left: 2px dashed #444; }
+  .legend { font-size: 13px; color: var(--muted); margin: 6px 0 0; }
+  .figure { margin: 18px 0; }
+  .figure img { width: 100%; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+  .figure figcaption { font-size: 13.5px; color: var(--muted); margin-top: 8px; }
+  .clips { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 12px; }
+  .clips video { width: 100%; border-radius: 8px; border: 1px solid var(--line); background: #000; }
+  .clips div { font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; background: #f0efea; padding: 1px 5px; border-radius: 4px; }
+  pre { background: #22221f; color: #eee; padding: 14px 16px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+  footer { padding: 30px 0 60px; color: var(--muted); font-size: 13px; }
+  footer a { color: var(--accent); }
+  @media (max-width: 640px) {
+    h1 { font-size: 28px; }
+    .bar-row { grid-template-columns: 1fr; gap: 4px; }
+    .bar-val { text-align: left; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Physical AI · 합성 데이터 실험</div>
+    <h1>월드모델로 만든 합성 데이터는 로봇 phase 분류에 도움이 될까?</h1>
+    <p class="lede">SO-100 pick-and-place 실제 데이터를 기준으로, 비디오 월드모델이 만든 합성 클립의 품질과 real / synthetic / real+synthetic 학습 성능을 작은 규모로 측정했습니다. 학습 없이 CLIP을 그대로 쓰는 zero-shot 기준선도 함께 측정했습니다.</p>
+    <div class="meta">데이터: <code>lerobot/svla_so100_pickplace</code> · 모델: Wan2.2-TI2V-5B, ResNet-18, CLIP ViT-B/32 · GPU: RTX 4090 1장 · 코드와 전체 결과: <a href="https://github.com/euiyulsong/physical-ai-synthetic-data">GitHub 리포</a></div>
+  </div>
+</header>
+
+<nav class="toc">
+  <div class="wrap">
+    <a href="#summary">요약</a>
+    <a href="#setup">실험 설정</a>
+    <a href="#zs">0. zero-shot</a>
+    <a href="#exp1">1. 합성 품질</a>
+    <a href="#exp2">2. real vs synth 학습</a>
+    <a href="#related">관련 연구</a>
+    <a href="#limits">한계·다음 단계</a>
+    <a href="#repro">재현</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<section id="summary">
+  <h2>요약</h2>
+  <p class="sub">이번 조건(1,000장, 텍스트 + 첫 프레임 조건, 3 seed)에서 얻은 결론입니다.</p>
+  <div class="cards">
+    <div class="card"><div class="k">real 학습 (supervised)</div><div class="v">93.0%</div><div class="d">± 1.6 · 3 seed</div></div>
+    <div class="card"><div class="k">synthetic 학습</div><div class="v">87.6%</div><div class="d">± 0.4 · 약 −5.4%p</div></div>
+    <div class="card"><div class="k">real + synthetic</div><div class="v">93.3%</div><div class="d">± 2.0 · +0.3%p (분산 내)</div></div>
+    <div class="card"><div class="k">zero-shot CLIP (앙상블)</div><div class="v">44.0%</div><div class="d">balanced acc 31.8% · chance 수준</div></div>
+  </div>
+  <ul>
+    <li><strong>합성만으로 학습하면 실제 데이터보다 낮습니다.</strong> 실제 평가 장면과의 도메인 차이와 합성 라벨 노이즈가 원인으로 보입니다.</li>
+    <li><strong>real에 합성을 더해도 유의미한 향상은 확인되지 않았습니다.</strong> 차이는 seed 표준편차 안에 있으며, 스텝 수도 2배가 되어 데이터 효과만 분리되지 않았습니다.</li>
+    <li><strong>zero-shot CLIP은 phase를 구분하지 못합니다.</strong> 다수 클래스 쏠림을 제외하면 chance 수준이며, supervised 대비 약 49%p 낮습니다.</li>
+    <li><strong>합성 클립은 움직임이 실제보다 약 3.7배 크고 시간 일관성이 낮습니다.</strong> 로봇 팔의 형태와 색이 프레임 사이에서 바뀌는 아티팩트가 자주 보입니다.</li>
+  </ul>
+  <div class="callout warn"><strong>해석의 범위.</strong> 이 실험은 작은 규모(1,000장, 3 epoch, 3 seed)이고 월드모델은 Cosmos 대신 Wan2.2-TI2V-5B로 대체했습니다. 따라서 "합성 데이터는 무용하다"가 아니라, <em>이 설정에서는 도움을 확인하지 못했다</em>는 결과입니다.</div>
+</section>
+
+<section id="setup">
+  <h2>실험 설정</h2>
+  <p class="sub">데이터 분할과 phase 라벨을 어떻게 정했는지 정리했습니다.</p>
+  <ul>
+    <li><strong>데이터:</strong> 50 에피소드, 19,631프레임, 30 fps, top 카메라 사용</li>
+    <li><strong>분할:</strong> 에피소드 0–34는 학습과 합성 조건(conditioning) 소스, 35–49는 평가 전용(합성 생성에 사용하지 않음)</li>
+    <li><strong>Phase 라벨 (자동):</strong> 그리퍼 action(dim 5)으로 프레임마다 부여
+      <ul>
+        <li><code>0 approach</code>: 그리퍼가 열린 뒤, 큐브를 잡기 전</li>
+        <li><code>1 transport</code>: 큐브를 잡고 이동 중</li>
+        <li><code>2 release</code>: 그리퍼를 다시 열어 놓은 구간 이후</li>
+      </ul>
+    </li>
+    <li><strong>합성 방법:</strong> 학습 에피소드의 실제 프레임 1장을 첫 프레임으로 쓰고, phase별 텍스트 프롬프트(4개 paraphrase 순환)로 480×640, 25프레임 클립 생성(30 steps, guidance 5.0). 클립당 약 28초(RTX 4090)입니다. 총 100 클립에서 1,000 샘플을 얻었습니다.</li>
+  </ul>
+</section>
+
+<section id="zs">
+  <h2>0. Zero-shot 기준선</h2>
+  <p class="sub">학습 없이 CLIP ViT-B/32(<code>laion2b_s34b_b79k</code>)가 텍스트 프롬프트만으로 phase를 맞히는지 확인했습니다. 실험 2와 <strong>같은 held-out 테스트 프레임 1,198장</strong>(에피소드 35–49, 5프레임 간격)을 사용했습니다.</p>
+
+  <table>
+    <thead><tr><th>설정</th><th class="num">Accuracy</th><th class="num">Macro-F1</th><th class="num">Balanced acc</th><th>예측 분포 (approach / transport / release)</th></tr></thead>
+    <tbody>
+      <tr><td>chance</td><td class="num">0.333</td><td class="num">–</td><td class="num">0.333</td><td>–</td></tr>
+      <tr><td>다수 클래스(approach) 항상 예측</td><td class="num">0.473</td><td class="num">–</td><td class="num">–</td><td>–</td></tr>
+      <tr><td>zero-shot, generic 프롬프트 (phase당 1문장)</td><td class="num">0.209</td><td class="num">0.195</td><td class="num">0.269</td><td>168 / <strong>884</strong> / 146</td></tr>
+      <tr><td>zero-shot, 프롬프트 앙상블 (phase당 6문장)</td><td class="num">0.440</td><td class="num">0.233</td><td class="num">0.318</td><td><strong>1110</strong> / 47 / 41</td></tr>
+      <tr><td><strong>참고: supervised real (실험 2)</strong></td><td class="num"><strong>0.930</strong></td><td class="num"><strong>0.919</strong></td><td class="num">–</td><td>–</td></tr>
+    </tbody>
+  </table>
+
+  <h3>앙상블의 클래스별 recall</h3>
+  <div class="bars">
+    <div class="bar-row"><div>approach</div><div class="bar-track"><div class="bar-fill" style="width:90.3%;background:var(--zs)"></div></div><div class="bar-val">0.90</div></div>
+    <div class="bar-row"><div>transport</div><div class="bar-track"><div class="bar-fill" style="width:4.3%;background:var(--zs)"></div></div><div class="bar-val">0.04</div></div>
+    <div class="bar-row"><div>release</div><div class="bar-track"><div class="bar-fill" style="width:0.9%;background:var(--zs)"></div></div><div class="bar-val">0.01</div></div>
+  </div>
+
+  <div class="callout"><strong>결론.</strong> CLIP 임베딩은 "큐브를 쥐고 있는지", "그리퍼가 열려 있는지" 같은 세밀한 상태를 텍스트로 구분하지 못합니다. 합성 프레임(실험 1, 의도한 phase 라벨)에서도 generic 0.325 / 앙상블 0.349로 chance 수준이었습니다. 한 모델과 6개 템플릿만 측정했으므로, 다른 VLM이나 더 넓은 프롬프트 탐색은 아직 확인하지 않았습니다.</div>
+</section>
+
+<section id="exp1">
+  <h2>1. 월드모델 합성 클립 품질</h2>
+  <p class="sub">합성 클립을 실제 프레임과 비교한 지표입니다 (<code>src/eval_synth_quality.py</code>).</p>
+
+  <table>
+    <thead><tr><th>지표</th><th class="num">합성 (1,000)</th><th class="num">실제 참조</th><th>해석</th></tr></thead>
+    <tbody>
+      <tr><td>CLIP zero-shot phase 정확도 (chance 0.33)</td><td class="num">0.325</td><td class="num">0.282</td><td>두 값 모두 무작위 수준. 품질 판단에 쓰기 어려움</td></tr>
+      <tr><td>실제 train 프레임과의 최근접 CLIP 유사도</td><td class="num">0.864</td><td class="num">0.977 (LOO)</td><td>합성은 실제와 덜 비슷함 (새로움 또는 아티팩트)</td></tr>
+      <tr><td>연속 프레임 CLIP 유사도 (2프레임 간격)</td><td class="num">0.945</td><td class="num">0.972</td><td>합성은 시간 일관성이 낮음</td></tr>
+      <tr><td>프레임 간 평균 픽셀 변화 |ΔI|</td><td class="num">0.039</td><td class="num">0.011</td><td><strong>합성 움직임이 약 3.7배 큼</strong> (떨림·변형 가능성)</td></tr>
+    </tbody>
+  </table>
+
+  <figure class="figure">
+    <img src="assets/synthetic_examples.png" alt="합성 클립 예시: 실제 conditioning 프레임과 생성 프레임 f5, f11, f17, f23">
+    <figcaption>각 행: 왼쪽 첫 칸은 conditioning 실제 프레임, 나머지 4칸은 생성 프레임(f5, f11, f17, f23). 로봇 팔의 색과 형태가 바뀌는 경우가 관찰됩니다.</figcaption>
+  </figure>
+
+  <h3>샘플 클립 (phase별)</h3>
+  <div class="clips">
+    <div><div>phase 0 · approach</div><video controls muted preload="metadata" src="assets/clip000_phase0.mp4"></video></div>
+    <div><div>phase 1 · transport</div><video controls muted preload="metadata" src="assets/clip001_phase1.mp4"></video></div>
+    <div><div>phase 2 · release</div><video controls muted preload="metadata" src="assets/clip002_phase2.mp4"></video></div>
+  </div>
+  <p class="legend">관찰: 배경과 테이블, 큐브 위치는 대체로 유지됩니다. 일부 phase 1 클립은 큐브가 그리퍼에 명확히 쥐어져 있지 않아, 프롬프트가 의도한 물리 상태가 항상 맞게 생성되지 않았습니다. 이는 합성 라벨 노이즈로 이어집니다.</p>
+</section>
+
+<section id="exp2">
+  <h2>2. real vs synthetic으로 phase 분류 학습</h2>
+  <p class="sub">ImageNet 사전학습 ResNet-18, 3-class 헤드, 입력 240×320, AdamW(lr 1e-4, cosine), batch size 1, 3 epoch, BN 동결, bf16. seed 0/1/2. 평가는 held-out 에피소드 1,198장입니다.</p>
+
+  <h3>Accuracy (mean ± std, 3 seed)</h3>
+  <div class="bars">
+    <div class="bar-row">
+      <div>real (1,000)</div>
+      <div class="bar-track"><div class="bar-fill" style="width:93.0%;background:var(--real)"></div><div class="bar-err" style="left:91.5%;width:3.1%"></div></div>
+      <div class="bar-val">0.930</div>
+    </div>
+    <div class="bar-row">
+      <div>synth (1,000)</div>
+      <div class="bar-track"><div class="bar-fill" style="width:87.6%;background:var(--synth)"></div><div class="bar-err" style="left:87.2%;width:0.8%"></div></div>
+      <div class="bar-val">0.876</div>
+    </div>
+    <div class="bar-row">
+      <div>real + synth (2,000)</div>
+      <div class="bar-track"><div class="bar-fill" style="width:93.3%;background:var(--mix)"></div><div class="bar-err" style="left:91.4%;width:3.9%"></div></div>
+      <div class="bar-val">0.933</div>
+    </div>
+  </div>
+  <p class="legend">막대 위 짙은 구간은 ±1 std입니다. 스텝 수는 real+synth가 2배입니다(같은 epoch 수).</p>
+
+  <table>
+    <thead><tr><th>학습 데이터</th><th class="num">학습 샘플</th><th class="num">Accuracy</th><th class="num">Macro-F1</th></tr></thead>
+    <tbody>
+      <tr><td>real</td><td class="num">1,000</td><td class="num">0.930 ± 0.016</td><td class="num">0.919 ± 0.016</td></tr>
+      <tr><td>synth</td><td class="num">1,000</td><td class="num">0.876 ± 0.004</td><td class="num">0.855 ± 0.004</td></tr>
+      <tr><td>real + synth</td><td class="num">2,000</td><td class="num">0.933 ± 0.019</td><td class="num">0.921 ± 0.021</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout"><strong>해석.</strong> 합성만으로는 약 5.4%p 낮습니다. real에 합성을 더한 경우의 +0.3%p는 seed 표준편차(약 2%p) 안이므로 향상이라고 말할 수 없습니다. 이번 조건에서는 "합성 데이터를 추가하면 성능이 오른다"는 근거를 얻지 못했습니다.</div>
+</section>
+
+<section id="related">
+  <h2>관련 연구</h2>
+  <p class="sub">같은 질문(월드모델 합성 영상이 로봇 학습에 도움이 되는가)을 다룬 최근 연구입니다. 수치는 검색으로 확인한 요약이며 원문과 직접 대조하지 않았습니다.</p>
+  <table>
+    <thead><tr><th>연구</th><th>방법</th><th>보고된 결과 / 시사점</th></tr></thead>
+    <tbody>
+      <tr><td><a href="https://arxiv.org/abs/2505.12705">DreamGen (NVIDIA, 2025)</a></td><td>비디오 월드모델 파인튜닝 → 롤아웃 → pseudo-action 라벨 → 정책 학습</td><td>합성 규모와 정책 성능이 log-linear 관계. 단일 환경 pick-and-place 기준</td></tr>
+      <tr><td><a href="https://developer.nvidia.com/blog/r2d2-training-generalist-robots-with-nvidia-research-workflows-and-world-foundation-models/">Isaac GR00T-Dreams / GR00T N1.5</a></td><td>DreamGen의 제품화, Cosmos-Predict2 적용</td><td>실제·시뮬·합성 데이터를 섞어 VLM 학습</td></tr>
+      <tr><td><a href="https://arxiv.org/pdf/2603.08546v1">Interactive World Simulator (arXiv 2603.08546)</a></td><td>실제 상호작용 데이터로 action-conditioned 영상 모델 학습</td><td>생성 데이터만으로 비슷한 성능. 시뮬 점수와 실로봇 점수가 강한 상관</td></tr>
+      <tr><td><a href="https://arxiv.org/html/2509.22407v1">EMMA / DreamTransfer (arXiv 2509.22407)</a></td><td>생성 기반 시각 전이로 외형 다양성 확장</td><td>보지 못한 외형에서 큰 상대 성공률 향상 보고</td></tr>
+      <tr><td><a href="https://arxiv.org/pdf/2604.11386">ComSim (arXiv 2604.11386)</a></td><td>시뮬 영상을 실제 분포로 변환하는 신경 단계 추가</td><td>단순 혼합은 sim-to-real 격차 때문에 도움이 안 되는 경우가 많다고 지적</td></tr>
+      <tr><td><a href="https://arxiv.org/pdf/2606.00113">World Models for Robotic Manipulation: A Survey (arXiv 2606.00113)</a></td><td>서베이</td><td>주된 실패 모드는 <strong>행동 불일치(action inconsistency)</strong>. 생성 후 검증 필요</td></tr>
+    </tbody>
+  </table>
+  <div class="callout"><strong>이 실험과의 차이.</strong> 위 연구들은 대부분 action 조건 또는 pseudo-action 라벨로 정책을 학습합니다. 이 실험은 action 조건이 없고 과제도 phase 분류입니다. 실험 1에서 본 "의도한 상태를 보여주지 않는 클립"은 같은 종류의 불일치 실패로 볼 수 있습니다.</div>
+</section>
+
+<section id="limits">
+  <h2>한계와 다음 단계</h2>
+  <h3>한계</h3>
+  <ul>
+    <li><strong>월드모델 교체:</strong> 공식 Cosmos-Predict2는 HF에서 gated라 익명 접근이 401로 막혔습니다. Wan2.2-TI2V-5B로 대체했습니다.</li>
+    <li><strong>action 조건 없음:</strong> 로봇 action 라벨을 합성 데이터에 붙이지 못해, 과제를 action 회귀가 아닌 phase 분류로 설정했습니다.</li>
+    <li><strong>합성 라벨 = 의도한 phase:</strong> 생성된 프레임이 그 phase를 실제로 보이는지 검증하지 않았습니다.</li>
+    <li><strong>규모:</strong> 1,000장, 3 epoch, 3 seed. real vs real+synth 차이는 더 많은 seed가 필요합니다.</li>
+    <li><strong>phase 라벨 근사:</strong> 그리퍼 신호 기반이라 경계 프레임에 오차가 있을 수 있습니다.</li>
+    <li><strong>zero-shot:</strong> CLIP ViT-B/32 한 모델, 6개 템플릿만 측정했습니다.</li>
+  </ul>
+  <h3>다음 단계</h3>
+  <ul>
+    <li>학습된 real 분류기로 <strong>합성 프레임의 phase 일치율</strong>을 측정해 라벨 노이즈를 정량화합니다.</li>
+    <li>일치율이 높은 합성 클립만 골라 학습하는 <strong>필터링 실험</strong>을 합니다.</li>
+    <li>Cosmos-Predict2 접근(HF 라이선스 동의와 토큰)이 가능하면 같은 파이프라인에서 교체해 비교합니다.</li>
+    <li>seed를 늘려(5+) real+synth 차이의 신뢰구간을 좁힙니다. 합성 데이터를 real과 같은 스텝 수에 맞춘 비교도 필요합니다.</li>
+  </ul>
+</section>
+
+<section id="repro">
+  <h2>재현</h2>
+  <p class="sub">전체 코드와 결과 파일은 <a href="https://github.com/euiyulsong/physical-ai-synthetic-data">GitHub 리포</a>에 있습니다.</p>
+  <pre><code>cd src
+python extract_frames.py        # 240x320 프레임 캐시
+python gen_synthetic.py         # 실험 1: 100 클립 생성 (약 50분, RTX 4090)
+python eval_synth_quality.py    # 실험 1 품질 지표
+python train_eval.py            # 실험 2: real / synth / real+synth x 3 seed
+python zero_shot_eval.py        # 실험 0: CLIP zero-shot</code></pre>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p>결과 파일: <code>results/exp1_quality.json</code>, <code>results/exp2_results.json</code>, <code>results/exp2_summary.csv</code>, <code>results/zero_shot_results.json</code>. 대용량 프레임과 모델 가중치는 리포에 포함하지 않았습니다.</p>
+</footer>
+
+</body>
+</html>
