@@ -1,0 +1,1001 @@
+clip,sample,phase,prompt,cond_global_idx,cond_episode,cond_frame,out_frame,path
+0,0,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11530,30,99,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip000_f05.png
+0,1,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11530,30,99,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip000_f07.png
+0,2,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11530,30,99,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip000_f09.png
+0,3,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11530,30,99,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip000_f11.png
+0,4,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11530,30,99,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip000_f13.png
+0,5,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11530,30,99,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip000_f15.png
+0,6,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11530,30,99,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip000_f17.png
+0,7,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11530,30,99,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip000_f19.png
+0,8,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11530,30,99,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip000_f21.png
+0,9,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11530,30,99,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip000_f23.png
+1,0,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,8302,21,207,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip001_f05.png
+1,1,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,8302,21,207,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip001_f07.png
+1,2,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,8302,21,207,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip001_f09.png
+1,3,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,8302,21,207,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip001_f11.png
+1,4,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,8302,21,207,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip001_f13.png
+1,5,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,8302,21,207,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip001_f15.png
+1,6,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,8302,21,207,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip001_f17.png
+1,7,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,8302,21,207,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip001_f19.png
+1,8,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,8302,21,207,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip001_f21.png
+1,9,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,8302,21,207,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip001_f23.png
+2,0,2,A robot arm opens its gripper and releases the cube into a box on the table.,6960,17,392,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip002_f05.png
+2,1,2,A robot arm opens its gripper and releases the cube into a box on the table.,6960,17,392,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip002_f07.png
+2,2,2,A robot arm opens its gripper and releases the cube into a box on the table.,6960,17,392,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip002_f09.png
+2,3,2,A robot arm opens its gripper and releases the cube into a box on the table.,6960,17,392,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip002_f11.png
+2,4,2,A robot arm opens its gripper and releases the cube into a box on the table.,6960,17,392,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip002_f13.png
+2,5,2,A robot arm opens its gripper and releases the cube into a box on the table.,6960,17,392,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip002_f15.png
+2,6,2,A robot arm opens its gripper and releases the cube into a box on the table.,6960,17,392,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip002_f17.png
+2,7,2,A robot arm opens its gripper and releases the cube into a box on the table.,6960,17,392,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip002_f19.png
+2,8,2,A robot arm opens its gripper and releases the cube into a box on the table.,6960,17,392,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip002_f21.png
+2,9,2,A robot arm opens its gripper and releases the cube into a box on the table.,6960,17,392,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip002_f23.png
+3,0,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4016,10,39,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip003_f05.png
+3,1,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4016,10,39,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip003_f07.png
+3,2,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4016,10,39,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip003_f09.png
+3,3,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4016,10,39,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip003_f11.png
+3,4,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4016,10,39,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip003_f13.png
+3,5,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4016,10,39,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip003_f15.png
+3,6,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4016,10,39,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip003_f17.png
+3,7,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4016,10,39,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip003_f19.png
+3,8,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4016,10,39,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip003_f21.png
+3,9,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4016,10,39,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip003_f23.png
+4,0,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,4205,10,228,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip004_f05.png
+4,1,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,4205,10,228,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip004_f07.png
+4,2,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,4205,10,228,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip004_f09.png
+4,3,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,4205,10,228,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip004_f11.png
+4,4,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,4205,10,228,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip004_f13.png
+4,5,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,4205,10,228,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip004_f15.png
+4,6,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,4205,10,228,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip004_f17.png
+4,7,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,4205,10,228,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip004_f19.png
+4,8,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,4205,10,228,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip004_f21.png
+4,9,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,4205,10,228,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip004_f23.png
+5,0,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,745,1,291,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip005_f05.png
+5,1,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,745,1,291,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip005_f07.png
+5,2,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,745,1,291,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip005_f09.png
+5,3,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,745,1,291,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip005_f11.png
+5,4,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,745,1,291,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip005_f13.png
+5,5,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,745,1,291,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip005_f15.png
+5,6,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,745,1,291,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip005_f17.png
+5,7,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,745,1,291,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip005_f19.png
+5,8,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,745,1,291,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip005_f21.png
+5,9,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,745,1,291,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip005_f23.png
+6,0,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",1017,2,95,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip006_f05.png
+6,1,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",1017,2,95,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip006_f07.png
+6,2,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",1017,2,95,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip006_f09.png
+6,3,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",1017,2,95,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip006_f11.png
+6,4,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",1017,2,95,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip006_f13.png
+6,5,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",1017,2,95,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip006_f15.png
+6,6,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",1017,2,95,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip006_f17.png
+6,7,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",1017,2,95,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip006_f19.png
+6,8,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",1017,2,95,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip006_f21.png
+6,9,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",1017,2,95,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip006_f23.png
+7,0,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,225,0,225,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip007_f05.png
+7,1,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,225,0,225,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip007_f07.png
+7,2,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,225,0,225,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip007_f09.png
+7,3,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,225,0,225,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip007_f11.png
+7,4,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,225,0,225,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip007_f13.png
+7,5,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,225,0,225,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip007_f15.png
+7,6,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,225,0,225,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip007_f17.png
+7,7,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,225,0,225,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip007_f19.png
+7,8,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,225,0,225,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip007_f21.png
+7,9,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,225,0,225,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip007_f23.png
+8,0,2,A robotic arm places a cube inside a box and then pulls the gripper back.,2127,4,369,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip008_f05.png
+8,1,2,A robotic arm places a cube inside a box and then pulls the gripper back.,2127,4,369,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip008_f07.png
+8,2,2,A robotic arm places a cube inside a box and then pulls the gripper back.,2127,4,369,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip008_f09.png
+8,3,2,A robotic arm places a cube inside a box and then pulls the gripper back.,2127,4,369,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip008_f11.png
+8,4,2,A robotic arm places a cube inside a box and then pulls the gripper back.,2127,4,369,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip008_f13.png
+8,5,2,A robotic arm places a cube inside a box and then pulls the gripper back.,2127,4,369,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip008_f15.png
+8,6,2,A robotic arm places a cube inside a box and then pulls the gripper back.,2127,4,369,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip008_f17.png
+8,7,2,A robotic arm places a cube inside a box and then pulls the gripper back.,2127,4,369,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip008_f19.png
+8,8,2,A robotic arm places a cube inside a box and then pulls the gripper back.,2127,4,369,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip008_f21.png
+8,9,2,A robotic arm places a cube inside a box and then pulls the gripper back.,2127,4,369,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip008_f23.png
+9,0,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11098,29,41,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip009_f05.png
+9,1,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11098,29,41,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip009_f07.png
+9,2,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11098,29,41,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip009_f09.png
+9,3,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11098,29,41,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip009_f11.png
+9,4,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11098,29,41,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip009_f13.png
+9,5,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11098,29,41,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip009_f15.png
+9,6,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11098,29,41,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip009_f17.png
+9,7,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11098,29,41,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip009_f19.png
+9,8,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11098,29,41,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip009_f21.png
+9,9,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11098,29,41,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip009_f23.png
+10,0,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8345,21,250,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip010_f05.png
+10,1,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8345,21,250,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip010_f07.png
+10,2,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8345,21,250,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip010_f09.png
+10,3,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8345,21,250,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip010_f11.png
+10,4,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8345,21,250,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip010_f13.png
+10,5,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8345,21,250,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip010_f15.png
+10,6,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8345,21,250,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip010_f17.png
+10,7,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8345,21,250,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip010_f19.png
+10,8,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8345,21,250,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip010_f21.png
+10,9,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8345,21,250,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip010_f23.png
+11,0,2,The robot gripper spreads open and lets go of the cube above the box.,12392,31,543,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip011_f05.png
+11,1,2,The robot gripper spreads open and lets go of the cube above the box.,12392,31,543,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip011_f07.png
+11,2,2,The robot gripper spreads open and lets go of the cube above the box.,12392,31,543,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip011_f09.png
+11,3,2,The robot gripper spreads open and lets go of the cube above the box.,12392,31,543,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip011_f11.png
+11,4,2,The robot gripper spreads open and lets go of the cube above the box.,12392,31,543,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip011_f13.png
+11,5,2,The robot gripper spreads open and lets go of the cube above the box.,12392,31,543,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip011_f15.png
+11,6,2,The robot gripper spreads open and lets go of the cube above the box.,12392,31,543,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip011_f17.png
+11,7,2,The robot gripper spreads open and lets go of the cube above the box.,12392,31,543,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip011_f19.png
+11,8,2,The robot gripper spreads open and lets go of the cube above the box.,12392,31,543,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip011_f21.png
+11,9,2,The robot gripper spreads open and lets go of the cube above the box.,12392,31,543,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip011_f23.png
+12,0,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",7044,18,67,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip012_f05.png
+12,1,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",7044,18,67,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip012_f07.png
+12,2,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",7044,18,67,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip012_f09.png
+12,3,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",7044,18,67,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip012_f11.png
+12,4,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",7044,18,67,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip012_f13.png
+12,5,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",7044,18,67,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip012_f15.png
+12,6,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",7044,18,67,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip012_f17.png
+12,7,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",7044,18,67,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip012_f19.png
+12,8,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",7044,18,67,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip012_f21.png
+12,9,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",7044,18,67,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip012_f23.png
+13,0,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7927,20,198,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip013_f05.png
+13,1,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7927,20,198,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip013_f07.png
+13,2,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7927,20,198,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip013_f09.png
+13,3,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7927,20,198,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip013_f11.png
+13,4,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7927,20,198,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip013_f13.png
+13,5,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7927,20,198,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip013_f15.png
+13,6,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7927,20,198,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip013_f17.png
+13,7,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7927,20,198,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip013_f19.png
+13,8,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7927,20,198,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip013_f21.png
+13,9,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7927,20,198,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip013_f23.png
+14,0,2,A robot arm opens its gripper and releases the cube into a box on the table.,13244,33,404,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip014_f05.png
+14,1,2,A robot arm opens its gripper and releases the cube into a box on the table.,13244,33,404,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip014_f07.png
+14,2,2,A robot arm opens its gripper and releases the cube into a box on the table.,13244,33,404,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip014_f09.png
+14,3,2,A robot arm opens its gripper and releases the cube into a box on the table.,13244,33,404,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip014_f11.png
+14,4,2,A robot arm opens its gripper and releases the cube into a box on the table.,13244,33,404,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip014_f13.png
+14,5,2,A robot arm opens its gripper and releases the cube into a box on the table.,13244,33,404,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip014_f15.png
+14,6,2,A robot arm opens its gripper and releases the cube into a box on the table.,13244,33,404,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip014_f17.png
+14,7,2,A robot arm opens its gripper and releases the cube into a box on the table.,13244,33,404,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip014_f19.png
+14,8,2,A robot arm opens its gripper and releases the cube into a box on the table.,13244,33,404,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip014_f21.png
+14,9,2,A robot arm opens its gripper and releases the cube into a box on the table.,13244,33,404,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip014_f23.png
+15,0,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,10040,26,40,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip015_f05.png
+15,1,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,10040,26,40,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip015_f07.png
+15,2,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,10040,26,40,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip015_f09.png
+15,3,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,10040,26,40,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip015_f11.png
+15,4,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,10040,26,40,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip015_f13.png
+15,5,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,10040,26,40,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip015_f15.png
+15,6,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,10040,26,40,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip015_f17.png
+15,7,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,10040,26,40,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip015_f19.png
+15,8,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,10040,26,40,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip015_f21.png
+15,9,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,10040,26,40,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip015_f23.png
+16,0,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,8286,21,191,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip016_f05.png
+16,1,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,8286,21,191,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip016_f07.png
+16,2,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,8286,21,191,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip016_f09.png
+16,3,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,8286,21,191,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip016_f11.png
+16,4,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,8286,21,191,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip016_f13.png
+16,5,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,8286,21,191,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip016_f15.png
+16,6,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,8286,21,191,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip016_f17.png
+16,7,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,8286,21,191,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip016_f19.png
+16,8,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,8286,21,191,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip016_f21.png
+16,9,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,8286,21,191,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip016_f23.png
+17,0,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,7620,19,258,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip017_f05.png
+17,1,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,7620,19,258,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip017_f07.png
+17,2,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,7620,19,258,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip017_f09.png
+17,3,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,7620,19,258,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip017_f11.png
+17,4,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,7620,19,258,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip017_f13.png
+17,5,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,7620,19,258,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip017_f15.png
+17,6,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,7620,19,258,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip017_f17.png
+17,7,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,7620,19,258,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip017_f19.png
+17,8,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,7620,19,258,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip017_f21.png
+17,9,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,7620,19,258,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip017_f23.png
+18,0,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7792,20,63,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip018_f05.png
+18,1,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7792,20,63,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip018_f07.png
+18,2,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7792,20,63,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip018_f09.png
+18,3,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7792,20,63,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip018_f11.png
+18,4,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7792,20,63,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip018_f13.png
+18,5,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7792,20,63,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip018_f15.png
+18,6,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7792,20,63,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip018_f17.png
+18,7,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7792,20,63,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip018_f19.png
+18,8,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7792,20,63,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip018_f21.png
+18,9,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7792,20,63,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip018_f23.png
+19,0,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,12682,32,258,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip019_f05.png
+19,1,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,12682,32,258,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip019_f07.png
+19,2,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,12682,32,258,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip019_f09.png
+19,3,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,12682,32,258,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip019_f11.png
+19,4,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,12682,32,258,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip019_f13.png
+19,5,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,12682,32,258,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip019_f15.png
+19,6,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,12682,32,258,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip019_f17.png
+19,7,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,12682,32,258,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip019_f19.png
+19,8,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,12682,32,258,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip019_f21.png
+19,9,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,12682,32,258,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip019_f23.png
+20,0,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3510,8,289,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip020_f05.png
+20,1,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3510,8,289,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip020_f07.png
+20,2,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3510,8,289,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip020_f09.png
+20,3,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3510,8,289,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip020_f11.png
+20,4,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3510,8,289,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip020_f13.png
+20,5,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3510,8,289,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip020_f15.png
+20,6,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3510,8,289,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip020_f17.png
+20,7,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3510,8,289,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip020_f19.png
+20,8,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3510,8,289,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip020_f21.png
+20,9,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3510,8,289,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip020_f23.png
+21,0,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11112,29,55,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip021_f05.png
+21,1,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11112,29,55,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip021_f07.png
+21,2,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11112,29,55,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip021_f09.png
+21,3,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11112,29,55,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip021_f11.png
+21,4,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11112,29,55,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip021_f13.png
+21,5,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11112,29,55,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip021_f15.png
+21,6,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11112,29,55,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip021_f17.png
+21,7,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11112,29,55,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip021_f19.png
+21,8,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11112,29,55,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip021_f21.png
+21,9,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11112,29,55,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip021_f23.png
+22,0,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8677,22,212,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip022_f05.png
+22,1,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8677,22,212,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip022_f07.png
+22,2,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8677,22,212,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip022_f09.png
+22,3,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8677,22,212,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip022_f11.png
+22,4,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8677,22,212,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip022_f13.png
+22,5,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8677,22,212,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip022_f15.png
+22,6,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8677,22,212,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip022_f17.png
+22,7,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8677,22,212,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip022_f19.png
+22,8,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8677,22,212,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip022_f21.png
+22,9,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,8677,22,212,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip022_f23.png
+23,0,2,The robot gripper spreads open and lets go of the cube above the box.,290,0,290,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip023_f05.png
+23,1,2,The robot gripper spreads open and lets go of the cube above the box.,290,0,290,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip023_f07.png
+23,2,2,The robot gripper spreads open and lets go of the cube above the box.,290,0,290,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip023_f09.png
+23,3,2,The robot gripper spreads open and lets go of the cube above the box.,290,0,290,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip023_f11.png
+23,4,2,The robot gripper spreads open and lets go of the cube above the box.,290,0,290,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip023_f13.png
+23,5,2,The robot gripper spreads open and lets go of the cube above the box.,290,0,290,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip023_f15.png
+23,6,2,The robot gripper spreads open and lets go of the cube above the box.,290,0,290,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip023_f17.png
+23,7,2,The robot gripper spreads open and lets go of the cube above the box.,290,0,290,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip023_f19.png
+23,8,2,The robot gripper spreads open and lets go of the cube above the box.,290,0,290,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip023_f21.png
+23,9,2,The robot gripper spreads open and lets go of the cube above the box.,290,0,290,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip023_f23.png
+24,0,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5524,14,80,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip024_f05.png
+24,1,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5524,14,80,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip024_f07.png
+24,2,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5524,14,80,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip024_f09.png
+24,3,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5524,14,80,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip024_f11.png
+24,4,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5524,14,80,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip024_f13.png
+24,5,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5524,14,80,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip024_f15.png
+24,6,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5524,14,80,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip024_f17.png
+24,7,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5524,14,80,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip024_f19.png
+24,8,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5524,14,80,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip024_f21.png
+24,9,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5524,14,80,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip024_f23.png
+25,0,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,11273,29,216,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip025_f05.png
+25,1,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,11273,29,216,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip025_f07.png
+25,2,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,11273,29,216,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip025_f09.png
+25,3,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,11273,29,216,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip025_f11.png
+25,4,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,11273,29,216,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip025_f13.png
+25,5,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,11273,29,216,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip025_f15.png
+25,6,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,11273,29,216,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip025_f17.png
+25,7,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,11273,29,216,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip025_f19.png
+25,8,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,11273,29,216,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip025_f21.png
+25,9,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,11273,29,216,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip025_f23.png
+26,0,2,A robot arm opens its gripper and releases the cube into a box on the table.,7669,19,307,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip026_f05.png
+26,1,2,A robot arm opens its gripper and releases the cube into a box on the table.,7669,19,307,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip026_f07.png
+26,2,2,A robot arm opens its gripper and releases the cube into a box on the table.,7669,19,307,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip026_f09.png
+26,3,2,A robot arm opens its gripper and releases the cube into a box on the table.,7669,19,307,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip026_f11.png
+26,4,2,A robot arm opens its gripper and releases the cube into a box on the table.,7669,19,307,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip026_f13.png
+26,5,2,A robot arm opens its gripper and releases the cube into a box on the table.,7669,19,307,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip026_f15.png
+26,6,2,A robot arm opens its gripper and releases the cube into a box on the table.,7669,19,307,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip026_f17.png
+26,7,2,A robot arm opens its gripper and releases the cube into a box on the table.,7669,19,307,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip026_f19.png
+26,8,2,A robot arm opens its gripper and releases the cube into a box on the table.,7669,19,307,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip026_f21.png
+26,9,2,A robot arm opens its gripper and releases the cube into a box on the table.,7669,19,307,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip026_f23.png
+27,0,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,477,1,23,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip027_f05.png
+27,1,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,477,1,23,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip027_f07.png
+27,2,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,477,1,23,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip027_f09.png
+27,3,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,477,1,23,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip027_f11.png
+27,4,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,477,1,23,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip027_f13.png
+27,5,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,477,1,23,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip027_f15.png
+27,6,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,477,1,23,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip027_f17.png
+27,7,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,477,1,23,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip027_f19.png
+27,8,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,477,1,23,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip027_f21.png
+27,9,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,477,1,23,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip027_f23.png
+28,0,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9863,25,271,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip028_f05.png
+28,1,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9863,25,271,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip028_f07.png
+28,2,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9863,25,271,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip028_f09.png
+28,3,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9863,25,271,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip028_f11.png
+28,4,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9863,25,271,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip028_f13.png
+28,5,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9863,25,271,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip028_f15.png
+28,6,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9863,25,271,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip028_f17.png
+28,7,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9863,25,271,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip028_f19.png
+28,8,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9863,25,271,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip028_f21.png
+28,9,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9863,25,271,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip028_f23.png
+29,0,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,10267,26,267,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip029_f05.png
+29,1,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,10267,26,267,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip029_f07.png
+29,2,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,10267,26,267,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip029_f09.png
+29,3,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,10267,26,267,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip029_f11.png
+29,4,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,10267,26,267,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip029_f13.png
+29,5,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,10267,26,267,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip029_f15.png
+29,6,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,10267,26,267,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip029_f17.png
+29,7,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,10267,26,267,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip029_f19.png
+29,8,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,10267,26,267,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip029_f21.png
+29,9,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,10267,26,267,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip029_f23.png
+30,0,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",11507,30,76,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip030_f05.png
+30,1,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",11507,30,76,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip030_f07.png
+30,2,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",11507,30,76,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip030_f09.png
+30,3,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",11507,30,76,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip030_f11.png
+30,4,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",11507,30,76,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip030_f13.png
+30,5,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",11507,30,76,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip030_f15.png
+30,6,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",11507,30,76,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip030_f17.png
+30,7,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",11507,30,76,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip030_f19.png
+30,8,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",11507,30,76,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip030_f21.png
+30,9,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",11507,30,76,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip030_f23.png
+31,0,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,2356,5,197,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip031_f05.png
+31,1,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,2356,5,197,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip031_f07.png
+31,2,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,2356,5,197,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip031_f09.png
+31,3,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,2356,5,197,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip031_f11.png
+31,4,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,2356,5,197,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip031_f13.png
+31,5,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,2356,5,197,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip031_f15.png
+31,6,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,2356,5,197,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip031_f17.png
+31,7,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,2356,5,197,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip031_f19.png
+31,8,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,2356,5,197,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip031_f21.png
+31,9,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,2356,5,197,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip031_f23.png
+32,0,2,A robotic arm places a cube inside a box and then pulls the gripper back.,1210,2,288,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip032_f05.png
+32,1,2,A robotic arm places a cube inside a box and then pulls the gripper back.,1210,2,288,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip032_f07.png
+32,2,2,A robotic arm places a cube inside a box and then pulls the gripper back.,1210,2,288,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip032_f09.png
+32,3,2,A robotic arm places a cube inside a box and then pulls the gripper back.,1210,2,288,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip032_f11.png
+32,4,2,A robotic arm places a cube inside a box and then pulls the gripper back.,1210,2,288,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip032_f13.png
+32,5,2,A robotic arm places a cube inside a box and then pulls the gripper back.,1210,2,288,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip032_f15.png
+32,6,2,A robotic arm places a cube inside a box and then pulls the gripper back.,1210,2,288,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip032_f17.png
+32,7,2,A robotic arm places a cube inside a box and then pulls the gripper back.,1210,2,288,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip032_f19.png
+32,8,2,A robotic arm places a cube inside a box and then pulls the gripper back.,1210,2,288,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip032_f21.png
+32,9,2,A robotic arm places a cube inside a box and then pulls the gripper back.,1210,2,288,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip032_f23.png
+33,0,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11602,30,171,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip033_f05.png
+33,1,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11602,30,171,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip033_f07.png
+33,2,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11602,30,171,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip033_f09.png
+33,3,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11602,30,171,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip033_f11.png
+33,4,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11602,30,171,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip033_f13.png
+33,5,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11602,30,171,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip033_f15.png
+33,6,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11602,30,171,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip033_f17.png
+33,7,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11602,30,171,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip033_f19.png
+33,8,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11602,30,171,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip033_f21.png
+33,9,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",11602,30,171,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip033_f23.png
+34,0,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,244,0,244,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip034_f05.png
+34,1,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,244,0,244,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip034_f07.png
+34,2,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,244,0,244,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip034_f09.png
+34,3,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,244,0,244,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip034_f11.png
+34,4,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,244,0,244,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip034_f13.png
+34,5,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,244,0,244,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip034_f15.png
+34,6,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,244,0,244,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip034_f17.png
+34,7,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,244,0,244,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip034_f19.png
+34,8,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,244,0,244,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip034_f21.png
+34,9,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,244,0,244,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip034_f23.png
+35,0,2,The robot gripper spreads open and lets go of the cube above the box.,7611,19,249,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip035_f05.png
+35,1,2,The robot gripper spreads open and lets go of the cube above the box.,7611,19,249,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip035_f07.png
+35,2,2,The robot gripper spreads open and lets go of the cube above the box.,7611,19,249,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip035_f09.png
+35,3,2,The robot gripper spreads open and lets go of the cube above the box.,7611,19,249,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip035_f11.png
+35,4,2,The robot gripper spreads open and lets go of the cube above the box.,7611,19,249,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip035_f13.png
+35,5,2,The robot gripper spreads open and lets go of the cube above the box.,7611,19,249,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip035_f15.png
+35,6,2,The robot gripper spreads open and lets go of the cube above the box.,7611,19,249,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip035_f17.png
+35,7,2,The robot gripper spreads open and lets go of the cube above the box.,7611,19,249,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip035_f19.png
+35,8,2,The robot gripper spreads open and lets go of the cube above the box.,7611,19,249,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip035_f21.png
+35,9,2,The robot gripper spreads open and lets go of the cube above the box.,7611,19,249,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip035_f23.png
+36,0,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",1047,2,125,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip036_f05.png
+36,1,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",1047,2,125,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip036_f07.png
+36,2,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",1047,2,125,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip036_f09.png
+36,3,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",1047,2,125,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip036_f11.png
+36,4,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",1047,2,125,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip036_f13.png
+36,5,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",1047,2,125,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip036_f15.png
+36,6,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",1047,2,125,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip036_f17.png
+36,7,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",1047,2,125,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip036_f19.png
+36,8,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",1047,2,125,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip036_f21.png
+36,9,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",1047,2,125,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip036_f23.png
+37,0,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,4178,10,201,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip037_f05.png
+37,1,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,4178,10,201,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip037_f07.png
+37,2,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,4178,10,201,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip037_f09.png
+37,3,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,4178,10,201,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip037_f11.png
+37,4,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,4178,10,201,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip037_f13.png
+37,5,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,4178,10,201,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip037_f15.png
+37,6,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,4178,10,201,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip037_f17.png
+37,7,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,4178,10,201,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip037_f19.png
+37,8,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,4178,10,201,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip037_f21.png
+37,9,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,4178,10,201,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip037_f23.png
+38,0,2,A robot arm opens its gripper and releases the cube into a box on the table.,6537,16,334,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip038_f05.png
+38,1,2,A robot arm opens its gripper and releases the cube into a box on the table.,6537,16,334,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip038_f07.png
+38,2,2,A robot arm opens its gripper and releases the cube into a box on the table.,6537,16,334,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip038_f09.png
+38,3,2,A robot arm opens its gripper and releases the cube into a box on the table.,6537,16,334,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip038_f11.png
+38,4,2,A robot arm opens its gripper and releases the cube into a box on the table.,6537,16,334,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip038_f13.png
+38,5,2,A robot arm opens its gripper and releases the cube into a box on the table.,6537,16,334,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip038_f15.png
+38,6,2,A robot arm opens its gripper and releases the cube into a box on the table.,6537,16,334,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip038_f17.png
+38,7,2,A robot arm opens its gripper and releases the cube into a box on the table.,6537,16,334,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip038_f19.png
+38,8,2,A robot arm opens its gripper and releases the cube into a box on the table.,6537,16,334,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip038_f21.png
+38,9,2,A robot arm opens its gripper and releases the cube into a box on the table.,6537,16,334,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip038_f23.png
+39,0,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5907,15,88,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip039_f05.png
+39,1,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5907,15,88,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip039_f07.png
+39,2,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5907,15,88,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip039_f09.png
+39,3,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5907,15,88,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip039_f11.png
+39,4,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5907,15,88,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip039_f13.png
+39,5,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5907,15,88,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip039_f15.png
+39,6,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5907,15,88,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip039_f17.png
+39,7,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5907,15,88,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip039_f19.png
+39,8,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5907,15,88,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip039_f21.png
+39,9,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5907,15,88,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip039_f23.png
+40,0,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,5305,13,218,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip040_f05.png
+40,1,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,5305,13,218,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip040_f07.png
+40,2,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,5305,13,218,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip040_f09.png
+40,3,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,5305,13,218,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip040_f11.png
+40,4,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,5305,13,218,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip040_f13.png
+40,5,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,5305,13,218,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip040_f15.png
+40,6,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,5305,13,218,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip040_f17.png
+40,7,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,5305,13,218,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip040_f19.png
+40,8,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,5305,13,218,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip040_f21.png
+40,9,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,5305,13,218,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip040_f23.png
+41,0,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,406,0,406,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip041_f05.png
+41,1,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,406,0,406,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip041_f07.png
+41,2,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,406,0,406,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip041_f09.png
+41,3,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,406,0,406,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip041_f11.png
+41,4,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,406,0,406,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip041_f13.png
+41,5,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,406,0,406,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip041_f15.png
+41,6,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,406,0,406,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip041_f17.png
+41,7,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,406,0,406,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip041_f19.png
+41,8,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,406,0,406,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip041_f21.png
+41,9,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,406,0,406,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip041_f23.png
+42,0,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",30,0,30,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip042_f05.png
+42,1,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",30,0,30,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip042_f07.png
+42,2,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",30,0,30,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip042_f09.png
+42,3,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",30,0,30,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip042_f11.png
+42,4,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",30,0,30,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip042_f13.png
+42,5,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",30,0,30,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip042_f15.png
+42,6,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",30,0,30,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip042_f17.png
+42,7,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",30,0,30,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip042_f19.png
+42,8,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",30,0,30,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip042_f21.png
+42,9,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",30,0,30,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip042_f23.png
+43,0,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,1622,3,280,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip043_f05.png
+43,1,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,1622,3,280,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip043_f07.png
+43,2,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,1622,3,280,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip043_f09.png
+43,3,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,1622,3,280,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip043_f11.png
+43,4,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,1622,3,280,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip043_f13.png
+43,5,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,1622,3,280,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip043_f15.png
+43,6,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,1622,3,280,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip043_f17.png
+43,7,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,1622,3,280,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip043_f19.png
+43,8,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,1622,3,280,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip043_f21.png
+43,9,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,1622,3,280,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip043_f23.png
+44,0,2,A robotic arm places a cube inside a box and then pulls the gripper back.,315,0,315,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip044_f05.png
+44,1,2,A robotic arm places a cube inside a box and then pulls the gripper back.,315,0,315,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip044_f07.png
+44,2,2,A robotic arm places a cube inside a box and then pulls the gripper back.,315,0,315,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip044_f09.png
+44,3,2,A robotic arm places a cube inside a box and then pulls the gripper back.,315,0,315,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip044_f11.png
+44,4,2,A robotic arm places a cube inside a box and then pulls the gripper back.,315,0,315,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip044_f13.png
+44,5,2,A robotic arm places a cube inside a box and then pulls the gripper back.,315,0,315,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip044_f15.png
+44,6,2,A robotic arm places a cube inside a box and then pulls the gripper back.,315,0,315,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip044_f17.png
+44,7,2,A robotic arm places a cube inside a box and then pulls the gripper back.,315,0,315,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip044_f19.png
+44,8,2,A robotic arm places a cube inside a box and then pulls the gripper back.,315,0,315,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip044_f21.png
+44,9,2,A robotic arm places a cube inside a box and then pulls the gripper back.,315,0,315,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip044_f23.png
+45,0,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9267,24,40,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip045_f05.png
+45,1,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9267,24,40,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip045_f07.png
+45,2,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9267,24,40,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip045_f09.png
+45,3,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9267,24,40,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip045_f11.png
+45,4,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9267,24,40,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip045_f13.png
+45,5,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9267,24,40,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip045_f15.png
+45,6,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9267,24,40,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip045_f17.png
+45,7,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9267,24,40,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip045_f19.png
+45,8,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9267,24,40,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip045_f21.png
+45,9,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9267,24,40,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip045_f23.png
+46,0,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,6804,17,236,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip046_f05.png
+46,1,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,6804,17,236,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip046_f07.png
+46,2,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,6804,17,236,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip046_f09.png
+46,3,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,6804,17,236,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip046_f11.png
+46,4,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,6804,17,236,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip046_f13.png
+46,5,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,6804,17,236,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip046_f15.png
+46,6,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,6804,17,236,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip046_f17.png
+46,7,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,6804,17,236,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip046_f19.png
+46,8,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,6804,17,236,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip046_f21.png
+46,9,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,6804,17,236,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip046_f23.png
+47,0,2,The robot gripper spreads open and lets go of the cube above the box.,9132,23,280,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip047_f05.png
+47,1,2,The robot gripper spreads open and lets go of the cube above the box.,9132,23,280,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip047_f07.png
+47,2,2,The robot gripper spreads open and lets go of the cube above the box.,9132,23,280,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip047_f09.png
+47,3,2,The robot gripper spreads open and lets go of the cube above the box.,9132,23,280,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip047_f11.png
+47,4,2,The robot gripper spreads open and lets go of the cube above the box.,9132,23,280,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip047_f13.png
+47,5,2,The robot gripper spreads open and lets go of the cube above the box.,9132,23,280,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip047_f15.png
+47,6,2,The robot gripper spreads open and lets go of the cube above the box.,9132,23,280,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip047_f17.png
+47,7,2,The robot gripper spreads open and lets go of the cube above the box.,9132,23,280,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip047_f19.png
+47,8,2,The robot gripper spreads open and lets go of the cube above the box.,9132,23,280,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip047_f21.png
+47,9,2,The robot gripper spreads open and lets go of the cube above the box.,9132,23,280,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip047_f23.png
+48,0,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",3694,9,105,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip048_f05.png
+48,1,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",3694,9,105,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip048_f07.png
+48,2,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",3694,9,105,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip048_f09.png
+48,3,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",3694,9,105,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip048_f11.png
+48,4,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",3694,9,105,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip048_f13.png
+48,5,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",3694,9,105,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip048_f15.png
+48,6,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",3694,9,105,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip048_f17.png
+48,7,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",3694,9,105,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip048_f19.png
+48,8,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",3694,9,105,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip048_f21.png
+48,9,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",3694,9,105,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip048_f23.png
+49,0,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7957,20,228,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip049_f05.png
+49,1,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7957,20,228,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip049_f07.png
+49,2,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7957,20,228,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip049_f09.png
+49,3,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7957,20,228,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip049_f11.png
+49,4,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7957,20,228,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip049_f13.png
+49,5,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7957,20,228,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip049_f15.png
+49,6,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7957,20,228,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip049_f17.png
+49,7,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7957,20,228,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip049_f19.png
+49,8,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7957,20,228,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip049_f21.png
+49,9,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7957,20,228,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip049_f23.png
+50,0,2,A robot arm opens its gripper and releases the cube into a box on the table.,10655,27,302,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip050_f05.png
+50,1,2,A robot arm opens its gripper and releases the cube into a box on the table.,10655,27,302,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip050_f07.png
+50,2,2,A robot arm opens its gripper and releases the cube into a box on the table.,10655,27,302,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip050_f09.png
+50,3,2,A robot arm opens its gripper and releases the cube into a box on the table.,10655,27,302,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip050_f11.png
+50,4,2,A robot arm opens its gripper and releases the cube into a box on the table.,10655,27,302,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip050_f13.png
+50,5,2,A robot arm opens its gripper and releases the cube into a box on the table.,10655,27,302,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip050_f15.png
+50,6,2,A robot arm opens its gripper and releases the cube into a box on the table.,10655,27,302,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip050_f17.png
+50,7,2,A robot arm opens its gripper and releases the cube into a box on the table.,10655,27,302,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip050_f19.png
+50,8,2,A robot arm opens its gripper and releases the cube into a box on the table.,10655,27,302,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip050_f21.png
+50,9,2,A robot arm opens its gripper and releases the cube into a box on the table.,10655,27,302,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip050_f23.png
+51,0,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5464,14,20,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip051_f05.png
+51,1,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5464,14,20,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip051_f07.png
+51,2,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5464,14,20,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip051_f09.png
+51,3,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5464,14,20,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip051_f11.png
+51,4,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5464,14,20,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip051_f13.png
+51,5,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5464,14,20,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip051_f15.png
+51,6,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5464,14,20,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip051_f17.png
+51,7,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5464,14,20,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip051_f19.png
+51,8,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5464,14,20,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip051_f21.png
+51,9,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5464,14,20,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip051_f23.png
+52,0,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,6037,15,218,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip052_f05.png
+52,1,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,6037,15,218,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip052_f07.png
+52,2,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,6037,15,218,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip052_f09.png
+52,3,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,6037,15,218,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip052_f11.png
+52,4,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,6037,15,218,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip052_f13.png
+52,5,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,6037,15,218,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip052_f15.png
+52,6,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,6037,15,218,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip052_f17.png
+52,7,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,6037,15,218,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip052_f19.png
+52,8,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,6037,15,218,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip052_f21.png
+52,9,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,6037,15,218,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip052_f23.png
+53,0,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,13628,34,363,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip053_f05.png
+53,1,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,13628,34,363,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip053_f07.png
+53,2,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,13628,34,363,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip053_f09.png
+53,3,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,13628,34,363,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip053_f11.png
+53,4,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,13628,34,363,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip053_f13.png
+53,5,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,13628,34,363,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip053_f15.png
+53,6,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,13628,34,363,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip053_f17.png
+53,7,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,13628,34,363,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip053_f19.png
+53,8,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,13628,34,363,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip053_f21.png
+53,9,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,13628,34,363,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip053_f23.png
+54,0,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",10848,28,169,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip054_f05.png
+54,1,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",10848,28,169,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip054_f07.png
+54,2,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",10848,28,169,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip054_f09.png
+54,3,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",10848,28,169,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip054_f11.png
+54,4,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",10848,28,169,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip054_f13.png
+54,5,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",10848,28,169,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip054_f15.png
+54,6,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",10848,28,169,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip054_f17.png
+54,7,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",10848,28,169,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip054_f19.png
+54,8,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",10848,28,169,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip054_f21.png
+54,9,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",10848,28,169,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip054_f23.png
+55,0,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,13463,34,198,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip055_f05.png
+55,1,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,13463,34,198,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip055_f07.png
+55,2,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,13463,34,198,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip055_f09.png
+55,3,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,13463,34,198,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip055_f11.png
+55,4,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,13463,34,198,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip055_f13.png
+55,5,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,13463,34,198,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip055_f15.png
+55,6,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,13463,34,198,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip055_f17.png
+55,7,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,13463,34,198,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip055_f19.png
+55,8,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,13463,34,198,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip055_f21.png
+55,9,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,13463,34,198,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip055_f23.png
+56,0,2,A robotic arm places a cube inside a box and then pulls the gripper back.,5042,12,324,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip056_f05.png
+56,1,2,A robotic arm places a cube inside a box and then pulls the gripper back.,5042,12,324,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip056_f07.png
+56,2,2,A robotic arm places a cube inside a box and then pulls the gripper back.,5042,12,324,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip056_f09.png
+56,3,2,A robotic arm places a cube inside a box and then pulls the gripper back.,5042,12,324,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip056_f11.png
+56,4,2,A robotic arm places a cube inside a box and then pulls the gripper back.,5042,12,324,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip056_f13.png
+56,5,2,A robotic arm places a cube inside a box and then pulls the gripper back.,5042,12,324,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip056_f15.png
+56,6,2,A robotic arm places a cube inside a box and then pulls the gripper back.,5042,12,324,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip056_f17.png
+56,7,2,A robotic arm places a cube inside a box and then pulls the gripper back.,5042,12,324,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip056_f19.png
+56,8,2,A robotic arm places a cube inside a box and then pulls the gripper back.,5042,12,324,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip056_f21.png
+56,9,2,A robotic arm places a cube inside a box and then pulls the gripper back.,5042,12,324,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip056_f23.png
+57,0,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9353,24,126,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip057_f05.png
+57,1,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9353,24,126,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip057_f07.png
+57,2,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9353,24,126,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip057_f09.png
+57,3,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9353,24,126,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip057_f11.png
+57,4,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9353,24,126,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip057_f13.png
+57,5,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9353,24,126,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip057_f15.png
+57,6,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9353,24,126,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip057_f17.png
+57,7,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9353,24,126,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip057_f19.png
+57,8,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9353,24,126,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip057_f21.png
+57,9,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",9353,24,126,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip057_f23.png
+58,0,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,13080,33,240,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip058_f05.png
+58,1,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,13080,33,240,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip058_f07.png
+58,2,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,13080,33,240,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip058_f09.png
+58,3,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,13080,33,240,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip058_f11.png
+58,4,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,13080,33,240,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip058_f13.png
+58,5,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,13080,33,240,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip058_f15.png
+58,6,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,13080,33,240,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip058_f17.png
+58,7,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,13080,33,240,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip058_f19.png
+58,8,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,13080,33,240,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip058_f21.png
+58,9,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,13080,33,240,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip058_f23.png
+59,0,2,The robot gripper spreads open and lets go of the cube above the box.,9147,23,295,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip059_f05.png
+59,1,2,The robot gripper spreads open and lets go of the cube above the box.,9147,23,295,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip059_f07.png
+59,2,2,The robot gripper spreads open and lets go of the cube above the box.,9147,23,295,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip059_f09.png
+59,3,2,The robot gripper spreads open and lets go of the cube above the box.,9147,23,295,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip059_f11.png
+59,4,2,The robot gripper spreads open and lets go of the cube above the box.,9147,23,295,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip059_f13.png
+59,5,2,The robot gripper spreads open and lets go of the cube above the box.,9147,23,295,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip059_f15.png
+59,6,2,The robot gripper spreads open and lets go of the cube above the box.,9147,23,295,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip059_f17.png
+59,7,2,The robot gripper spreads open and lets go of the cube above the box.,9147,23,295,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip059_f19.png
+59,8,2,The robot gripper spreads open and lets go of the cube above the box.,9147,23,295,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip059_f21.png
+59,9,2,The robot gripper spreads open and lets go of the cube above the box.,9147,23,295,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip059_f23.png
+60,0,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11471,30,40,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip060_f05.png
+60,1,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11471,30,40,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip060_f07.png
+60,2,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11471,30,40,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip060_f09.png
+60,3,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11471,30,40,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip060_f11.png
+60,4,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11471,30,40,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip060_f13.png
+60,5,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11471,30,40,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip060_f15.png
+60,6,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11471,30,40,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip060_f17.png
+60,7,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11471,30,40,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip060_f19.png
+60,8,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11471,30,40,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip060_f21.png
+60,9,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",11471,30,40,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip060_f23.png
+61,0,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,9050,23,198,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip061_f05.png
+61,1,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,9050,23,198,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip061_f07.png
+61,2,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,9050,23,198,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip061_f09.png
+61,3,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,9050,23,198,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip061_f11.png
+61,4,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,9050,23,198,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip061_f13.png
+61,5,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,9050,23,198,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip061_f15.png
+61,6,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,9050,23,198,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip061_f17.png
+61,7,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,9050,23,198,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip061_f19.png
+61,8,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,9050,23,198,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip061_f21.png
+61,9,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,9050,23,198,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip061_f23.png
+62,0,2,A robot arm opens its gripper and releases the cube into a box on the table.,9919,25,327,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip062_f05.png
+62,1,2,A robot arm opens its gripper and releases the cube into a box on the table.,9919,25,327,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip062_f07.png
+62,2,2,A robot arm opens its gripper and releases the cube into a box on the table.,9919,25,327,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip062_f09.png
+62,3,2,A robot arm opens its gripper and releases the cube into a box on the table.,9919,25,327,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip062_f11.png
+62,4,2,A robot arm opens its gripper and releases the cube into a box on the table.,9919,25,327,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip062_f13.png
+62,5,2,A robot arm opens its gripper and releases the cube into a box on the table.,9919,25,327,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip062_f15.png
+62,6,2,A robot arm opens its gripper and releases the cube into a box on the table.,9919,25,327,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip062_f17.png
+62,7,2,A robot arm opens its gripper and releases the cube into a box on the table.,9919,25,327,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip062_f19.png
+62,8,2,A robot arm opens its gripper and releases the cube into a box on the table.,9919,25,327,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip062_f21.png
+62,9,2,A robot arm opens its gripper and releases the cube into a box on the table.,9919,25,327,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip062_f23.png
+63,0,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5494,14,50,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip063_f05.png
+63,1,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5494,14,50,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip063_f07.png
+63,2,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5494,14,50,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip063_f09.png
+63,3,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5494,14,50,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip063_f11.png
+63,4,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5494,14,50,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip063_f13.png
+63,5,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5494,14,50,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip063_f15.png
+63,6,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5494,14,50,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip063_f17.png
+63,7,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5494,14,50,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip063_f19.png
+63,8,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5494,14,50,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip063_f21.png
+63,9,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,5494,14,50,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip063_f23.png
+64,0,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,11639,30,208,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip064_f05.png
+64,1,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,11639,30,208,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip064_f07.png
+64,2,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,11639,30,208,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip064_f09.png
+64,3,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,11639,30,208,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip064_f11.png
+64,4,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,11639,30,208,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip064_f13.png
+64,5,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,11639,30,208,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip064_f15.png
+64,6,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,11639,30,208,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip064_f17.png
+64,7,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,11639,30,208,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip064_f19.png
+64,8,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,11639,30,208,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip064_f21.png
+64,9,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,11639,30,208,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip064_f23.png
+65,0,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,1701,3,359,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip065_f05.png
+65,1,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,1701,3,359,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip065_f07.png
+65,2,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,1701,3,359,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip065_f09.png
+65,3,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,1701,3,359,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip065_f11.png
+65,4,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,1701,3,359,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip065_f13.png
+65,5,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,1701,3,359,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip065_f15.png
+65,6,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,1701,3,359,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip065_f17.png
+65,7,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,1701,3,359,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip065_f19.png
+65,8,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,1701,3,359,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip065_f21.png
+65,9,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,1701,3,359,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip065_f23.png
+66,0,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",8106,21,11,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip066_f05.png
+66,1,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",8106,21,11,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip066_f07.png
+66,2,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",8106,21,11,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip066_f09.png
+66,3,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",8106,21,11,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip066_f11.png
+66,4,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",8106,21,11,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip066_f13.png
+66,5,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",8106,21,11,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip066_f15.png
+66,6,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",8106,21,11,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip066_f17.png
+66,7,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",8106,21,11,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip066_f19.png
+66,8,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",8106,21,11,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip066_f21.png
+66,9,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",8106,21,11,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip066_f23.png
+67,0,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,9415,24,188,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip067_f05.png
+67,1,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,9415,24,188,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip067_f07.png
+67,2,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,9415,24,188,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip067_f09.png
+67,3,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,9415,24,188,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip067_f11.png
+67,4,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,9415,24,188,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip067_f13.png
+67,5,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,9415,24,188,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip067_f15.png
+67,6,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,9415,24,188,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip067_f17.png
+67,7,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,9415,24,188,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip067_f19.png
+67,8,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,9415,24,188,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip067_f21.png
+67,9,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,9415,24,188,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip067_f23.png
+68,0,2,A robotic arm places a cube inside a box and then pulls the gripper back.,12088,31,239,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip068_f05.png
+68,1,2,A robotic arm places a cube inside a box and then pulls the gripper back.,12088,31,239,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip068_f07.png
+68,2,2,A robotic arm places a cube inside a box and then pulls the gripper back.,12088,31,239,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip068_f09.png
+68,3,2,A robotic arm places a cube inside a box and then pulls the gripper back.,12088,31,239,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip068_f11.png
+68,4,2,A robotic arm places a cube inside a box and then pulls the gripper back.,12088,31,239,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip068_f13.png
+68,5,2,A robotic arm places a cube inside a box and then pulls the gripper back.,12088,31,239,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip068_f15.png
+68,6,2,A robotic arm places a cube inside a box and then pulls the gripper back.,12088,31,239,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip068_f17.png
+68,7,2,A robotic arm places a cube inside a box and then pulls the gripper back.,12088,31,239,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip068_f19.png
+68,8,2,A robotic arm places a cube inside a box and then pulls the gripper back.,12088,31,239,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip068_f21.png
+68,9,2,A robotic arm places a cube inside a box and then pulls the gripper back.,12088,31,239,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip068_f23.png
+69,0,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7378,19,16,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip069_f05.png
+69,1,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7378,19,16,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip069_f07.png
+69,2,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7378,19,16,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip069_f09.png
+69,3,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7378,19,16,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip069_f11.png
+69,4,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7378,19,16,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip069_f13.png
+69,5,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7378,19,16,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip069_f15.png
+69,6,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7378,19,16,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip069_f17.png
+69,7,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7378,19,16,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip069_f19.png
+69,8,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7378,19,16,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip069_f21.png
+69,9,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7378,19,16,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip069_f23.png
+70,0,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,4955,12,237,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip070_f05.png
+70,1,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,4955,12,237,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip070_f07.png
+70,2,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,4955,12,237,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip070_f09.png
+70,3,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,4955,12,237,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip070_f11.png
+70,4,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,4955,12,237,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip070_f13.png
+70,5,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,4955,12,237,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip070_f15.png
+70,6,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,4955,12,237,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip070_f17.png
+70,7,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,4955,12,237,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip070_f19.png
+70,8,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,4955,12,237,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip070_f21.png
+70,9,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,4955,12,237,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip070_f23.png
+71,0,2,The robot gripper spreads open and lets go of the cube above the box.,3919,9,330,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip071_f05.png
+71,1,2,The robot gripper spreads open and lets go of the cube above the box.,3919,9,330,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip071_f07.png
+71,2,2,The robot gripper spreads open and lets go of the cube above the box.,3919,9,330,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip071_f09.png
+71,3,2,The robot gripper spreads open and lets go of the cube above the box.,3919,9,330,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip071_f11.png
+71,4,2,The robot gripper spreads open and lets go of the cube above the box.,3919,9,330,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip071_f13.png
+71,5,2,The robot gripper spreads open and lets go of the cube above the box.,3919,9,330,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip071_f15.png
+71,6,2,The robot gripper spreads open and lets go of the cube above the box.,3919,9,330,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip071_f17.png
+71,7,2,The robot gripper spreads open and lets go of the cube above the box.,3919,9,330,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip071_f19.png
+71,8,2,The robot gripper spreads open and lets go of the cube above the box.,3919,9,330,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip071_f21.png
+71,9,2,The robot gripper spreads open and lets go of the cube above the box.,3919,9,330,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip071_f23.png
+72,0,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5909,15,90,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip072_f05.png
+72,1,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5909,15,90,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip072_f07.png
+72,2,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5909,15,90,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip072_f09.png
+72,3,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5909,15,90,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip072_f11.png
+72,4,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5909,15,90,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip072_f13.png
+72,5,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5909,15,90,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip072_f15.png
+72,6,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5909,15,90,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip072_f17.png
+72,7,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5909,15,90,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip072_f19.png
+72,8,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5909,15,90,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip072_f21.png
+72,9,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",5909,15,90,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip072_f23.png
+73,0,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,6400,16,197,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip073_f05.png
+73,1,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,6400,16,197,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip073_f07.png
+73,2,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,6400,16,197,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip073_f09.png
+73,3,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,6400,16,197,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip073_f11.png
+73,4,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,6400,16,197,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip073_f13.png
+73,5,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,6400,16,197,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip073_f15.png
+73,6,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,6400,16,197,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip073_f17.png
+73,7,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,6400,16,197,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip073_f19.png
+73,8,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,6400,16,197,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip073_f21.png
+73,9,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,6400,16,197,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip073_f23.png
+74,0,2,A robot arm opens its gripper and releases the cube into a box on the table.,9986,25,394,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip074_f05.png
+74,1,2,A robot arm opens its gripper and releases the cube into a box on the table.,9986,25,394,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip074_f07.png
+74,2,2,A robot arm opens its gripper and releases the cube into a box on the table.,9986,25,394,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip074_f09.png
+74,3,2,A robot arm opens its gripper and releases the cube into a box on the table.,9986,25,394,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip074_f11.png
+74,4,2,A robot arm opens its gripper and releases the cube into a box on the table.,9986,25,394,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip074_f13.png
+74,5,2,A robot arm opens its gripper and releases the cube into a box on the table.,9986,25,394,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip074_f15.png
+74,6,2,A robot arm opens its gripper and releases the cube into a box on the table.,9986,25,394,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip074_f17.png
+74,7,2,A robot arm opens its gripper and releases the cube into a box on the table.,9986,25,394,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip074_f19.png
+74,8,2,A robot arm opens its gripper and releases the cube into a box on the table.,9986,25,394,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip074_f21.png
+74,9,2,A robot arm opens its gripper and releases the cube into a box on the table.,9986,25,394,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip074_f23.png
+75,0,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11977,31,128,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip075_f05.png
+75,1,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11977,31,128,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip075_f07.png
+75,2,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11977,31,128,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip075_f09.png
+75,3,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11977,31,128,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip075_f11.png
+75,4,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11977,31,128,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip075_f13.png
+75,5,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11977,31,128,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip075_f15.png
+75,6,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11977,31,128,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip075_f17.png
+75,7,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11977,31,128,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip075_f19.png
+75,8,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11977,31,128,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip075_f21.png
+75,9,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11977,31,128,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip075_f23.png
+76,0,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,1099,2,177,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip076_f05.png
+76,1,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,1099,2,177,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip076_f07.png
+76,2,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,1099,2,177,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip076_f09.png
+76,3,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,1099,2,177,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip076_f11.png
+76,4,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,1099,2,177,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip076_f13.png
+76,5,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,1099,2,177,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip076_f15.png
+76,6,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,1099,2,177,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip076_f17.png
+76,7,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,1099,2,177,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip076_f19.png
+76,8,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,1099,2,177,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip076_f21.png
+76,9,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,1099,2,177,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip076_f23.png
+77,0,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,12758,32,334,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip077_f05.png
+77,1,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,12758,32,334,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip077_f07.png
+77,2,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,12758,32,334,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip077_f09.png
+77,3,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,12758,32,334,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip077_f11.png
+77,4,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,12758,32,334,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip077_f13.png
+77,5,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,12758,32,334,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip077_f15.png
+77,6,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,12758,32,334,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip077_f17.png
+77,7,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,12758,32,334,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip077_f19.png
+77,8,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,12758,32,334,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip077_f21.png
+77,9,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,12758,32,334,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip077_f23.png
+78,0,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7412,19,50,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip078_f05.png
+78,1,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7412,19,50,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip078_f07.png
+78,2,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7412,19,50,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip078_f09.png
+78,3,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7412,19,50,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip078_f11.png
+78,4,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7412,19,50,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip078_f13.png
+78,5,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7412,19,50,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip078_f15.png
+78,6,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7412,19,50,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip078_f17.png
+78,7,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7412,19,50,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip078_f19.png
+78,8,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7412,19,50,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip078_f21.png
+78,9,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",7412,19,50,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip078_f23.png
+79,0,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,4895,12,177,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip079_f05.png
+79,1,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,4895,12,177,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip079_f07.png
+79,2,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,4895,12,177,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip079_f09.png
+79,3,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,4895,12,177,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip079_f11.png
+79,4,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,4895,12,177,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip079_f13.png
+79,5,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,4895,12,177,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip079_f15.png
+79,6,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,4895,12,177,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip079_f17.png
+79,7,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,4895,12,177,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip079_f19.png
+79,8,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,4895,12,177,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip079_f21.png
+79,9,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,4895,12,177,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip079_f23.png
+80,0,2,A robotic arm places a cube inside a box and then pulls the gripper back.,9502,24,275,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip080_f05.png
+80,1,2,A robotic arm places a cube inside a box and then pulls the gripper back.,9502,24,275,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip080_f07.png
+80,2,2,A robotic arm places a cube inside a box and then pulls the gripper back.,9502,24,275,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip080_f09.png
+80,3,2,A robotic arm places a cube inside a box and then pulls the gripper back.,9502,24,275,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip080_f11.png
+80,4,2,A robotic arm places a cube inside a box and then pulls the gripper back.,9502,24,275,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip080_f13.png
+80,5,2,A robotic arm places a cube inside a box and then pulls the gripper back.,9502,24,275,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip080_f15.png
+80,6,2,A robotic arm places a cube inside a box and then pulls the gripper back.,9502,24,275,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip080_f17.png
+80,7,2,A robotic arm places a cube inside a box and then pulls the gripper back.,9502,24,275,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip080_f19.png
+80,8,2,A robotic arm places a cube inside a box and then pulls the gripper back.,9502,24,275,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip080_f21.png
+80,9,2,A robotic arm places a cube inside a box and then pulls the gripper back.,9502,24,275,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip080_f23.png
+81,0,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7859,20,130,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip081_f05.png
+81,1,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7859,20,130,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip081_f07.png
+81,2,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7859,20,130,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip081_f09.png
+81,3,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7859,20,130,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip081_f11.png
+81,4,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7859,20,130,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip081_f13.png
+81,5,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7859,20,130,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip081_f15.png
+81,6,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7859,20,130,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip081_f17.png
+81,7,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7859,20,130,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip081_f19.png
+81,8,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7859,20,130,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip081_f21.png
+81,9,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",7859,20,130,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip081_f23.png
+82,0,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,3446,8,225,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip082_f05.png
+82,1,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,3446,8,225,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip082_f07.png
+82,2,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,3446,8,225,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip082_f09.png
+82,3,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,3446,8,225,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip082_f11.png
+82,4,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,3446,8,225,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip082_f13.png
+82,5,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,3446,8,225,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip082_f15.png
+82,6,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,3446,8,225,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip082_f17.png
+82,7,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,3446,8,225,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip082_f19.png
+82,8,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,3446,8,225,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip082_f21.png
+82,9,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,3446,8,225,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip082_f23.png
+83,0,2,The robot gripper spreads open and lets go of the cube above the box.,3971,9,382,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip083_f05.png
+83,1,2,The robot gripper spreads open and lets go of the cube above the box.,3971,9,382,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip083_f07.png
+83,2,2,The robot gripper spreads open and lets go of the cube above the box.,3971,9,382,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip083_f09.png
+83,3,2,The robot gripper spreads open and lets go of the cube above the box.,3971,9,382,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip083_f11.png
+83,4,2,The robot gripper spreads open and lets go of the cube above the box.,3971,9,382,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip083_f13.png
+83,5,2,The robot gripper spreads open and lets go of the cube above the box.,3971,9,382,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip083_f15.png
+83,6,2,The robot gripper spreads open and lets go of the cube above the box.,3971,9,382,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip083_f17.png
+83,7,2,The robot gripper spreads open and lets go of the cube above the box.,3971,9,382,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip083_f19.png
+83,8,2,The robot gripper spreads open and lets go of the cube above the box.,3971,9,382,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip083_f21.png
+83,9,2,The robot gripper spreads open and lets go of the cube above the box.,3971,9,382,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip083_f23.png
+84,0,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",9765,25,173,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip084_f05.png
+84,1,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",9765,25,173,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip084_f07.png
+84,2,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",9765,25,173,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip084_f09.png
+84,3,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",9765,25,173,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip084_f11.png
+84,4,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",9765,25,173,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip084_f13.png
+84,5,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",9765,25,173,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip084_f15.png
+84,6,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",9765,25,173,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip084_f17.png
+84,7,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",9765,25,173,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip084_f19.png
+84,8,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",9765,25,173,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip084_f21.png
+84,9,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",9765,25,173,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip084_f23.png
+85,0,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7597,19,235,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip085_f05.png
+85,1,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7597,19,235,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip085_f07.png
+85,2,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7597,19,235,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip085_f09.png
+85,3,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7597,19,235,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip085_f11.png
+85,4,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7597,19,235,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip085_f13.png
+85,5,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7597,19,235,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip085_f15.png
+85,6,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7597,19,235,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip085_f17.png
+85,7,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7597,19,235,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip085_f19.png
+85,8,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7597,19,235,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip085_f21.png
+85,9,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,7597,19,235,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip085_f23.png
+86,0,2,A robot arm opens its gripper and releases the cube into a box on the table.,6930,17,362,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip086_f05.png
+86,1,2,A robot arm opens its gripper and releases the cube into a box on the table.,6930,17,362,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip086_f07.png
+86,2,2,A robot arm opens its gripper and releases the cube into a box on the table.,6930,17,362,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip086_f09.png
+86,3,2,A robot arm opens its gripper and releases the cube into a box on the table.,6930,17,362,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip086_f11.png
+86,4,2,A robot arm opens its gripper and releases the cube into a box on the table.,6930,17,362,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip086_f13.png
+86,5,2,A robot arm opens its gripper and releases the cube into a box on the table.,6930,17,362,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip086_f15.png
+86,6,2,A robot arm opens its gripper and releases the cube into a box on the table.,6930,17,362,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip086_f17.png
+86,7,2,A robot arm opens its gripper and releases the cube into a box on the table.,6930,17,362,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip086_f19.png
+86,8,2,A robot arm opens its gripper and releases the cube into a box on the table.,6930,17,362,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip086_f21.png
+86,9,2,A robot arm opens its gripper and releases the cube into a box on the table.,6930,17,362,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip086_f23.png
+87,0,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4782,12,64,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip087_f05.png
+87,1,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4782,12,64,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip087_f07.png
+87,2,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4782,12,64,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip087_f09.png
+87,3,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4782,12,64,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip087_f11.png
+87,4,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4782,12,64,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip087_f13.png
+87,5,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4782,12,64,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip087_f15.png
+87,6,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4782,12,64,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip087_f17.png
+87,7,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4782,12,64,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip087_f19.png
+87,8,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4782,12,64,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip087_f21.png
+87,9,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,4782,12,64,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip087_f23.png
+88,0,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9848,25,256,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip088_f05.png
+88,1,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9848,25,256,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip088_f07.png
+88,2,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9848,25,256,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip088_f09.png
+88,3,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9848,25,256,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip088_f11.png
+88,4,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9848,25,256,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip088_f13.png
+88,5,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9848,25,256,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip088_f15.png
+88,6,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9848,25,256,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip088_f17.png
+88,7,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9848,25,256,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip088_f19.png
+88,8,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9848,25,256,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip088_f21.png
+88,9,1,The SO-100 robot arm lifts the grasped cube and moves it toward a box.,9848,25,256,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip088_f23.png
+89,0,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,5327,13,240,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip089_f05.png
+89,1,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,5327,13,240,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip089_f07.png
+89,2,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,5327,13,240,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip089_f09.png
+89,3,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,5327,13,240,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip089_f11.png
+89,4,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,5327,13,240,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip089_f13.png
+89,5,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,5327,13,240,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip089_f15.png
+89,6,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,5327,13,240,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip089_f17.png
+89,7,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,5327,13,240,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip089_f19.png
+89,8,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,5327,13,240,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip089_f21.png
+89,9,2,The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it.,5327,13,240,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip089_f23.png
+90,0,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",4726,12,8,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip090_f05.png
+90,1,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",4726,12,8,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip090_f07.png
+90,2,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",4726,12,8,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip090_f09.png
+90,3,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",4726,12,8,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip090_f11.png
+90,4,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",4726,12,8,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip090_f13.png
+90,5,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",4726,12,8,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip090_f15.png
+90,6,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",4726,12,8,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip090_f17.png
+90,7,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",4726,12,8,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip090_f19.png
+90,8,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",4726,12,8,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip090_f21.png
+90,9,0,"A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed.",4726,12,8,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip090_f23.png
+91,0,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,11690,30,259,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip091_f05.png
+91,1,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,11690,30,259,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip091_f07.png
+91,2,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,11690,30,259,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip091_f09.png
+91,3,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,11690,30,259,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip091_f11.png
+91,4,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,11690,30,259,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip091_f13.png
+91,5,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,11690,30,259,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip091_f15.png
+91,6,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,11690,30,259,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip091_f17.png
+91,7,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,11690,30,259,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip091_f19.png
+91,8,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,11690,30,259,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip091_f21.png
+91,9,1,A robotic arm transports a cube in its closed gripper over the tabletop toward the box.,11690,30,259,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip091_f23.png
+92,0,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3199,7,329,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip092_f05.png
+92,1,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3199,7,329,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip092_f07.png
+92,2,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3199,7,329,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip092_f09.png
+92,3,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3199,7,329,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip092_f11.png
+92,4,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3199,7,329,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip092_f13.png
+92,5,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3199,7,329,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip092_f15.png
+92,6,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3199,7,329,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip092_f17.png
+92,7,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3199,7,329,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip092_f19.png
+92,8,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3199,7,329,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip092_f21.png
+92,9,2,A robotic arm places a cube inside a box and then pulls the gripper back.,3199,7,329,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip092_f23.png
+93,0,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",3303,8,82,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip093_f05.png
+93,1,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",3303,8,82,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip093_f07.png
+93,2,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",3303,8,82,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip093_f09.png
+93,3,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",3303,8,82,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip093_f11.png
+93,4,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",3303,8,82,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip093_f13.png
+93,5,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",3303,8,82,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip093_f15.png
+93,6,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",3303,8,82,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip093_f17.png
+93,7,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",3303,8,82,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip093_f19.png
+93,8,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",3303,8,82,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip093_f21.png
+93,9,0,"The robot gripper slowly moves toward the cube, fingers spread open, before grasping.",3303,8,82,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip093_f23.png
+94,0,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,9390,24,163,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip094_f05.png
+94,1,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,9390,24,163,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip094_f07.png
+94,2,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,9390,24,163,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip094_f09.png
+94,3,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,9390,24,163,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip094_f11.png
+94,4,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,9390,24,163,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip094_f13.png
+94,5,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,9390,24,163,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip094_f15.png
+94,6,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,9390,24,163,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip094_f17.png
+94,7,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,9390,24,163,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip094_f19.png
+94,8,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,9390,24,163,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip094_f21.png
+94,9,1,The robot gripper keeps the cube grasped while the arm moves it through the workspace.,9390,24,163,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip094_f23.png
+95,0,2,The robot gripper spreads open and lets go of the cube above the box.,8754,22,289,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip095_f05.png
+95,1,2,The robot gripper spreads open and lets go of the cube above the box.,8754,22,289,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip095_f07.png
+95,2,2,The robot gripper spreads open and lets go of the cube above the box.,8754,22,289,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip095_f09.png
+95,3,2,The robot gripper spreads open and lets go of the cube above the box.,8754,22,289,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip095_f11.png
+95,4,2,The robot gripper spreads open and lets go of the cube above the box.,8754,22,289,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip095_f13.png
+95,5,2,The robot gripper spreads open and lets go of the cube above the box.,8754,22,289,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip095_f15.png
+95,6,2,The robot gripper spreads open and lets go of the cube above the box.,8754,22,289,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip095_f17.png
+95,7,2,The robot gripper spreads open and lets go of the cube above the box.,8754,22,289,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip095_f19.png
+95,8,2,The robot gripper spreads open and lets go of the cube above the box.,8754,22,289,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip095_f21.png
+95,9,2,The robot gripper spreads open and lets go of the cube above the box.,8754,22,289,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip095_f23.png
+96,0,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",562,1,108,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip096_f05.png
+96,1,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",562,1,108,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip096_f07.png
+96,2,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",562,1,108,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip096_f09.png
+96,3,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",562,1,108,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip096_f11.png
+96,4,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",562,1,108,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip096_f13.png
+96,5,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",562,1,108,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip096_f15.png
+96,6,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",562,1,108,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip096_f17.png
+96,7,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",562,1,108,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip096_f19.png
+96,8,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",562,1,108,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip096_f21.png
+96,9,0,"A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube.",562,1,108,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip096_f23.png
+97,0,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,1137,2,215,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip097_f05.png
+97,1,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,1137,2,215,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip097_f07.png
+97,2,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,1137,2,215,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip097_f09.png
+97,3,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,1137,2,215,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip097_f11.png
+97,4,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,1137,2,215,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip097_f13.png
+97,5,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,1137,2,215,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip097_f15.png
+97,6,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,1137,2,215,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip097_f17.png
+97,7,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,1137,2,215,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip097_f19.png
+97,8,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,1137,2,215,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip097_f21.png
+97,9,1,A robot arm holds a cube firmly in its gripper and carries it across the table.,1137,2,215,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip097_f23.png
+98,0,2,A robot arm opens its gripper and releases the cube into a box on the table.,5031,12,313,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip098_f05.png
+98,1,2,A robot arm opens its gripper and releases the cube into a box on the table.,5031,12,313,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip098_f07.png
+98,2,2,A robot arm opens its gripper and releases the cube into a box on the table.,5031,12,313,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip098_f09.png
+98,3,2,A robot arm opens its gripper and releases the cube into a box on the table.,5031,12,313,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip098_f11.png
+98,4,2,A robot arm opens its gripper and releases the cube into a box on the table.,5031,12,313,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip098_f13.png
+98,5,2,A robot arm opens its gripper and releases the cube into a box on the table.,5031,12,313,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip098_f15.png
+98,6,2,A robot arm opens its gripper and releases the cube into a box on the table.,5031,12,313,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip098_f17.png
+98,7,2,A robot arm opens its gripper and releases the cube into a box on the table.,5031,12,313,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip098_f19.png
+98,8,2,A robot arm opens its gripper and releases the cube into a box on the table.,5031,12,313,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip098_f21.png
+98,9,2,A robot arm opens its gripper and releases the cube into a box on the table.,5031,12,313,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip098_f23.png
+99,0,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11209,29,152,5,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip099_f05.png
+99,1,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11209,29,152,7,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip099_f07.png
+99,2,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11209,29,152,9,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip099_f09.png
+99,3,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11209,29,152,11,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip099_f11.png
+99,4,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11209,29,152,13,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip099_f13.png
+99,5,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11209,29,152,15,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip099_f15.png
+99,6,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11209,29,152,17,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip099_f17.png
+99,7,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11209,29,152,19,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip099_f19.png
+99,8,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11209,29,152,21,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip099_f21.png
+99,9,0,The SO-100 robot arm reaches down toward the cube on the table with its gripper open.,11209,29,152,23,/home/euiyul/physical-ai-synthetic-data/work/synth/frames/clip099_f23.png

@@ -1,0 +1,802 @@
+[
+ {
+  "clip": 0,
+  "phase": 0,
+  "global_idx": 11530,
+  "episode": 30,
+  "frame_in_ep": 99,
+  "prompt": "A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube."
+ },
+ {
+  "clip": 1,
+  "phase": 1,
+  "global_idx": 8302,
+  "episode": 21,
+  "frame_in_ep": 207,
+  "prompt": "A robot arm holds a cube firmly in its gripper and carries it across the table."
+ },
+ {
+  "clip": 2,
+  "phase": 2,
+  "global_idx": 6960,
+  "episode": 17,
+  "frame_in_ep": 392,
+  "prompt": "A robot arm opens its gripper and releases the cube into a box on the table."
+ },
+ {
+  "clip": 3,
+  "phase": 0,
+  "global_idx": 4016,
+  "episode": 10,
+  "frame_in_ep": 39,
+  "prompt": "The SO-100 robot arm reaches down toward the cube on the table with its gripper open."
+ },
+ {
+  "clip": 4,
+  "phase": 1,
+  "global_idx": 4205,
+  "episode": 10,
+  "frame_in_ep": 228,
+  "prompt": "The SO-100 robot arm lifts the grasped cube and moves it toward a box."
+ },
+ {
+  "clip": 5,
+  "phase": 2,
+  "global_idx": 745,
+  "episode": 1,
+  "frame_in_ep": 291,
+  "prompt": "The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it."
+ },
+ {
+  "clip": 6,
+  "phase": 0,
+  "global_idx": 1017,
+  "episode": 2,
+  "frame_in_ep": 95,
+  "prompt": "A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed."
+ },
+ {
+  "clip": 7,
+  "phase": 1,
+  "global_idx": 225,
+  "episode": 0,
+  "frame_in_ep": 225,
+  "prompt": "A robotic arm transports a cube in its closed gripper over the tabletop toward the box."
+ },
+ {
+  "clip": 8,
+  "phase": 2,
+  "global_idx": 2127,
+  "episode": 4,
+  "frame_in_ep": 369,
+  "prompt": "A robotic arm places a cube inside a box and then pulls the gripper back."
+ },
+ {
+  "clip": 9,
+  "phase": 0,
+  "global_idx": 11098,
+  "episode": 29,
+  "frame_in_ep": 41,
+  "prompt": "The robot gripper slowly moves toward the cube, fingers spread open, before grasping."
+ },
+ {
+  "clip": 10,
+  "phase": 1,
+  "global_idx": 8345,
+  "episode": 21,
+  "frame_in_ep": 250,
+  "prompt": "The robot gripper keeps the cube grasped while the arm moves it through the workspace."
+ },
+ {
+  "clip": 11,
+  "phase": 2,
+  "global_idx": 12392,
+  "episode": 31,
+  "frame_in_ep": 543,
+  "prompt": "The robot gripper spreads open and lets go of the cube above the box."
+ },
+ {
+  "clip": 12,
+  "phase": 0,
+  "global_idx": 7044,
+  "episode": 18,
+  "frame_in_ep": 67,
+  "prompt": "A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube."
+ },
+ {
+  "clip": 13,
+  "phase": 1,
+  "global_idx": 7927,
+  "episode": 20,
+  "frame_in_ep": 198,
+  "prompt": "A robot arm holds a cube firmly in its gripper and carries it across the table."
+ },
+ {
+  "clip": 14,
+  "phase": 2,
+  "global_idx": 13244,
+  "episode": 33,
+  "frame_in_ep": 404,
+  "prompt": "A robot arm opens its gripper and releases the cube into a box on the table."
+ },
+ {
+  "clip": 15,
+  "phase": 0,
+  "global_idx": 10040,
+  "episode": 26,
+  "frame_in_ep": 40,
+  "prompt": "The SO-100 robot arm reaches down toward the cube on the table with its gripper open."
+ },
+ {
+  "clip": 16,
+  "phase": 1,
+  "global_idx": 8286,
+  "episode": 21,
+  "frame_in_ep": 191,
+  "prompt": "The SO-100 robot arm lifts the grasped cube and moves it toward a box."
+ },
+ {
+  "clip": 17,
+  "phase": 2,
+  "global_idx": 7620,
+  "episode": 19,
+  "frame_in_ep": 258,
+  "prompt": "The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it."
+ },
+ {
+  "clip": 18,
+  "phase": 0,
+  "global_idx": 7792,
+  "episode": 20,
+  "frame_in_ep": 63,
+  "prompt": "A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed."
+ },
+ {
+  "clip": 19,
+  "phase": 1,
+  "global_idx": 12682,
+  "episode": 32,
+  "frame_in_ep": 258,
+  "prompt": "A robotic arm transports a cube in its closed gripper over the tabletop toward the box."
+ },
+ {
+  "clip": 20,
+  "phase": 2,
+  "global_idx": 3510,
+  "episode": 8,
+  "frame_in_ep": 289,
+  "prompt": "A robotic arm places a cube inside a box and then pulls the gripper back."
+ },
+ {
+  "clip": 21,
+  "phase": 0,
+  "global_idx": 11112,
+  "episode": 29,
+  "frame_in_ep": 55,
+  "prompt": "The robot gripper slowly moves toward the cube, fingers spread open, before grasping."
+ },
+ {
+  "clip": 22,
+  "phase": 1,
+  "global_idx": 8677,
+  "episode": 22,
+  "frame_in_ep": 212,
+  "prompt": "The robot gripper keeps the cube grasped while the arm moves it through the workspace."
+ },
+ {
+  "clip": 23,
+  "phase": 2,
+  "global_idx": 290,
+  "episode": 0,
+  "frame_in_ep": 290,
+  "prompt": "The robot gripper spreads open and lets go of the cube above the box."
+ },
+ {
+  "clip": 24,
+  "phase": 0,
+  "global_idx": 5524,
+  "episode": 14,
+  "frame_in_ep": 80,
+  "prompt": "A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube."
+ },
+ {
+  "clip": 25,
+  "phase": 1,
+  "global_idx": 11273,
+  "episode": 29,
+  "frame_in_ep": 216,
+  "prompt": "A robot arm holds a cube firmly in its gripper and carries it across the table."
+ },
+ {
+  "clip": 26,
+  "phase": 2,
+  "global_idx": 7669,
+  "episode": 19,
+  "frame_in_ep": 307,
+  "prompt": "A robot arm opens its gripper and releases the cube into a box on the table."
+ },
+ {
+  "clip": 27,
+  "phase": 0,
+  "global_idx": 477,
+  "episode": 1,
+  "frame_in_ep": 23,
+  "prompt": "The SO-100 robot arm reaches down toward the cube on the table with its gripper open."
+ },
+ {
+  "clip": 28,
+  "phase": 1,
+  "global_idx": 9863,
+  "episode": 25,
+  "frame_in_ep": 271,
+  "prompt": "The SO-100 robot arm lifts the grasped cube and moves it toward a box."
+ },
+ {
+  "clip": 29,
+  "phase": 2,
+  "global_idx": 10267,
+  "episode": 26,
+  "frame_in_ep": 267,
+  "prompt": "The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it."
+ },
+ {
+  "clip": 30,
+  "phase": 0,
+  "global_idx": 11507,
+  "episode": 30,
+  "frame_in_ep": 76,
+  "prompt": "A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed."
+ },
+ {
+  "clip": 31,
+  "phase": 1,
+  "global_idx": 2356,
+  "episode": 5,
+  "frame_in_ep": 197,
+  "prompt": "A robotic arm transports a cube in its closed gripper over the tabletop toward the box."
+ },
+ {
+  "clip": 32,
+  "phase": 2,
+  "global_idx": 1210,
+  "episode": 2,
+  "frame_in_ep": 288,
+  "prompt": "A robotic arm places a cube inside a box and then pulls the gripper back."
+ },
+ {
+  "clip": 33,
+  "phase": 0,
+  "global_idx": 11602,
+  "episode": 30,
+  "frame_in_ep": 171,
+  "prompt": "The robot gripper slowly moves toward the cube, fingers spread open, before grasping."
+ },
+ {
+  "clip": 34,
+  "phase": 1,
+  "global_idx": 244,
+  "episode": 0,
+  "frame_in_ep": 244,
+  "prompt": "The robot gripper keeps the cube grasped while the arm moves it through the workspace."
+ },
+ {
+  "clip": 35,
+  "phase": 2,
+  "global_idx": 7611,
+  "episode": 19,
+  "frame_in_ep": 249,
+  "prompt": "The robot gripper spreads open and lets go of the cube above the box."
+ },
+ {
+  "clip": 36,
+  "phase": 0,
+  "global_idx": 1047,
+  "episode": 2,
+  "frame_in_ep": 125,
+  "prompt": "A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube."
+ },
+ {
+  "clip": 37,
+  "phase": 1,
+  "global_idx": 4178,
+  "episode": 10,
+  "frame_in_ep": 201,
+  "prompt": "A robot arm holds a cube firmly in its gripper and carries it across the table."
+ },
+ {
+  "clip": 38,
+  "phase": 2,
+  "global_idx": 6537,
+  "episode": 16,
+  "frame_in_ep": 334,
+  "prompt": "A robot arm opens its gripper and releases the cube into a box on the table."
+ },
+ {
+  "clip": 39,
+  "phase": 0,
+  "global_idx": 5907,
+  "episode": 15,
+  "frame_in_ep": 88,
+  "prompt": "The SO-100 robot arm reaches down toward the cube on the table with its gripper open."
+ },
+ {
+  "clip": 40,
+  "phase": 1,
+  "global_idx": 5305,
+  "episode": 13,
+  "frame_in_ep": 218,
+  "prompt": "The SO-100 robot arm lifts the grasped cube and moves it toward a box."
+ },
+ {
+  "clip": 41,
+  "phase": 2,
+  "global_idx": 406,
+  "episode": 0,
+  "frame_in_ep": 406,
+  "prompt": "The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it."
+ },
+ {
+  "clip": 42,
+  "phase": 0,
+  "global_idx": 30,
+  "episode": 0,
+  "frame_in_ep": 30,
+  "prompt": "A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed."
+ },
+ {
+  "clip": 43,
+  "phase": 1,
+  "global_idx": 1622,
+  "episode": 3,
+  "frame_in_ep": 280,
+  "prompt": "A robotic arm transports a cube in its closed gripper over the tabletop toward the box."
+ },
+ {
+  "clip": 44,
+  "phase": 2,
+  "global_idx": 315,
+  "episode": 0,
+  "frame_in_ep": 315,
+  "prompt": "A robotic arm places a cube inside a box and then pulls the gripper back."
+ },
+ {
+  "clip": 45,
+  "phase": 0,
+  "global_idx": 9267,
+  "episode": 24,
+  "frame_in_ep": 40,
+  "prompt": "The robot gripper slowly moves toward the cube, fingers spread open, before grasping."
+ },
+ {
+  "clip": 46,
+  "phase": 1,
+  "global_idx": 6804,
+  "episode": 17,
+  "frame_in_ep": 236,
+  "prompt": "The robot gripper keeps the cube grasped while the arm moves it through the workspace."
+ },
+ {
+  "clip": 47,
+  "phase": 2,
+  "global_idx": 9132,
+  "episode": 23,
+  "frame_in_ep": 280,
+  "prompt": "The robot gripper spreads open and lets go of the cube above the box."
+ },
+ {
+  "clip": 48,
+  "phase": 0,
+  "global_idx": 3694,
+  "episode": 9,
+  "frame_in_ep": 105,
+  "prompt": "A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube."
+ },
+ {
+  "clip": 49,
+  "phase": 1,
+  "global_idx": 7957,
+  "episode": 20,
+  "frame_in_ep": 228,
+  "prompt": "A robot arm holds a cube firmly in its gripper and carries it across the table."
+ },
+ {
+  "clip": 50,
+  "phase": 2,
+  "global_idx": 10655,
+  "episode": 27,
+  "frame_in_ep": 302,
+  "prompt": "A robot arm opens its gripper and releases the cube into a box on the table."
+ },
+ {
+  "clip": 51,
+  "phase": 0,
+  "global_idx": 5464,
+  "episode": 14,
+  "frame_in_ep": 20,
+  "prompt": "The SO-100 robot arm reaches down toward the cube on the table with its gripper open."
+ },
+ {
+  "clip": 52,
+  "phase": 1,
+  "global_idx": 6037,
+  "episode": 15,
+  "frame_in_ep": 218,
+  "prompt": "The SO-100 robot arm lifts the grasped cube and moves it toward a box."
+ },
+ {
+  "clip": 53,
+  "phase": 2,
+  "global_idx": 13628,
+  "episode": 34,
+  "frame_in_ep": 363,
+  "prompt": "The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it."
+ },
+ {
+  "clip": 54,
+  "phase": 0,
+  "global_idx": 10848,
+  "episode": 28,
+  "frame_in_ep": 169,
+  "prompt": "A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed."
+ },
+ {
+  "clip": 55,
+  "phase": 1,
+  "global_idx": 13463,
+  "episode": 34,
+  "frame_in_ep": 198,
+  "prompt": "A robotic arm transports a cube in its closed gripper over the tabletop toward the box."
+ },
+ {
+  "clip": 56,
+  "phase": 2,
+  "global_idx": 5042,
+  "episode": 12,
+  "frame_in_ep": 324,
+  "prompt": "A robotic arm places a cube inside a box and then pulls the gripper back."
+ },
+ {
+  "clip": 57,
+  "phase": 0,
+  "global_idx": 9353,
+  "episode": 24,
+  "frame_in_ep": 126,
+  "prompt": "The robot gripper slowly moves toward the cube, fingers spread open, before grasping."
+ },
+ {
+  "clip": 58,
+  "phase": 1,
+  "global_idx": 13080,
+  "episode": 33,
+  "frame_in_ep": 240,
+  "prompt": "The robot gripper keeps the cube grasped while the arm moves it through the workspace."
+ },
+ {
+  "clip": 59,
+  "phase": 2,
+  "global_idx": 9147,
+  "episode": 23,
+  "frame_in_ep": 295,
+  "prompt": "The robot gripper spreads open and lets go of the cube above the box."
+ },
+ {
+  "clip": 60,
+  "phase": 0,
+  "global_idx": 11471,
+  "episode": 30,
+  "frame_in_ep": 40,
+  "prompt": "A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube."
+ },
+ {
+  "clip": 61,
+  "phase": 1,
+  "global_idx": 9050,
+  "episode": 23,
+  "frame_in_ep": 198,
+  "prompt": "A robot arm holds a cube firmly in its gripper and carries it across the table."
+ },
+ {
+  "clip": 62,
+  "phase": 2,
+  "global_idx": 9919,
+  "episode": 25,
+  "frame_in_ep": 327,
+  "prompt": "A robot arm opens its gripper and releases the cube into a box on the table."
+ },
+ {
+  "clip": 63,
+  "phase": 0,
+  "global_idx": 5494,
+  "episode": 14,
+  "frame_in_ep": 50,
+  "prompt": "The SO-100 robot arm reaches down toward the cube on the table with its gripper open."
+ },
+ {
+  "clip": 64,
+  "phase": 1,
+  "global_idx": 11639,
+  "episode": 30,
+  "frame_in_ep": 208,
+  "prompt": "The SO-100 robot arm lifts the grasped cube and moves it toward a box."
+ },
+ {
+  "clip": 65,
+  "phase": 2,
+  "global_idx": 1701,
+  "episode": 3,
+  "frame_in_ep": 359,
+  "prompt": "The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it."
+ },
+ {
+  "clip": 66,
+  "phase": 0,
+  "global_idx": 8106,
+  "episode": 21,
+  "frame_in_ep": 11,
+  "prompt": "A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed."
+ },
+ {
+  "clip": 67,
+  "phase": 1,
+  "global_idx": 9415,
+  "episode": 24,
+  "frame_in_ep": 188,
+  "prompt": "A robotic arm transports a cube in its closed gripper over the tabletop toward the box."
+ },
+ {
+  "clip": 68,
+  "phase": 2,
+  "global_idx": 12088,
+  "episode": 31,
+  "frame_in_ep": 239,
+  "prompt": "A robotic arm places a cube inside a box and then pulls the gripper back."
+ },
+ {
+  "clip": 69,
+  "phase": 0,
+  "global_idx": 7378,
+  "episode": 19,
+  "frame_in_ep": 16,
+  "prompt": "The robot gripper slowly moves toward the cube, fingers spread open, before grasping."
+ },
+ {
+  "clip": 70,
+  "phase": 1,
+  "global_idx": 4955,
+  "episode": 12,
+  "frame_in_ep": 237,
+  "prompt": "The robot gripper keeps the cube grasped while the arm moves it through the workspace."
+ },
+ {
+  "clip": 71,
+  "phase": 2,
+  "global_idx": 3919,
+  "episode": 9,
+  "frame_in_ep": 330,
+  "prompt": "The robot gripper spreads open and lets go of the cube above the box."
+ },
+ {
+  "clip": 72,
+  "phase": 0,
+  "global_idx": 5909,
+  "episode": 15,
+  "frame_in_ep": 90,
+  "prompt": "A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube."
+ },
+ {
+  "clip": 73,
+  "phase": 1,
+  "global_idx": 6400,
+  "episode": 16,
+  "frame_in_ep": 197,
+  "prompt": "A robot arm holds a cube firmly in its gripper and carries it across the table."
+ },
+ {
+  "clip": 74,
+  "phase": 2,
+  "global_idx": 9986,
+  "episode": 25,
+  "frame_in_ep": 394,
+  "prompt": "A robot arm opens its gripper and releases the cube into a box on the table."
+ },
+ {
+  "clip": 75,
+  "phase": 0,
+  "global_idx": 11977,
+  "episode": 31,
+  "frame_in_ep": 128,
+  "prompt": "The SO-100 robot arm reaches down toward the cube on the table with its gripper open."
+ },
+ {
+  "clip": 76,
+  "phase": 1,
+  "global_idx": 1099,
+  "episode": 2,
+  "frame_in_ep": 177,
+  "prompt": "The SO-100 robot arm lifts the grasped cube and moves it toward a box."
+ },
+ {
+  "clip": 77,
+  "phase": 2,
+  "global_idx": 12758,
+  "episode": 32,
+  "frame_in_ep": 334,
+  "prompt": "The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it."
+ },
+ {
+  "clip": 78,
+  "phase": 0,
+  "global_idx": 7412,
+  "episode": 19,
+  "frame_in_ep": 50,
+  "prompt": "A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed."
+ },
+ {
+  "clip": 79,
+  "phase": 1,
+  "global_idx": 4895,
+  "episode": 12,
+  "frame_in_ep": 177,
+  "prompt": "A robotic arm transports a cube in its closed gripper over the tabletop toward the box."
+ },
+ {
+  "clip": 80,
+  "phase": 2,
+  "global_idx": 9502,
+  "episode": 24,
+  "frame_in_ep": 275,
+  "prompt": "A robotic arm places a cube inside a box and then pulls the gripper back."
+ },
+ {
+  "clip": 81,
+  "phase": 0,
+  "global_idx": 7859,
+  "episode": 20,
+  "frame_in_ep": 130,
+  "prompt": "The robot gripper slowly moves toward the cube, fingers spread open, before grasping."
+ },
+ {
+  "clip": 82,
+  "phase": 1,
+  "global_idx": 3446,
+  "episode": 8,
+  "frame_in_ep": 225,
+  "prompt": "The robot gripper keeps the cube grasped while the arm moves it through the workspace."
+ },
+ {
+  "clip": 83,
+  "phase": 2,
+  "global_idx": 3971,
+  "episode": 9,
+  "frame_in_ep": 382,
+  "prompt": "The robot gripper spreads open and lets go of the cube above the box."
+ },
+ {
+  "clip": 84,
+  "phase": 0,
+  "global_idx": 9765,
+  "episode": 25,
+  "frame_in_ep": 173,
+  "prompt": "A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube."
+ },
+ {
+  "clip": 85,
+  "phase": 1,
+  "global_idx": 7597,
+  "episode": 19,
+  "frame_in_ep": 235,
+  "prompt": "A robot arm holds a cube firmly in its gripper and carries it across the table."
+ },
+ {
+  "clip": 86,
+  "phase": 2,
+  "global_idx": 6930,
+  "episode": 17,
+  "frame_in_ep": 362,
+  "prompt": "A robot arm opens its gripper and releases the cube into a box on the table."
+ },
+ {
+  "clip": 87,
+  "phase": 0,
+  "global_idx": 4782,
+  "episode": 12,
+  "frame_in_ep": 64,
+  "prompt": "The SO-100 robot arm reaches down toward the cube on the table with its gripper open."
+ },
+ {
+  "clip": 88,
+  "phase": 1,
+  "global_idx": 9848,
+  "episode": 25,
+  "frame_in_ep": 256,
+  "prompt": "The SO-100 robot arm lifts the grasped cube and moves it toward a box."
+ },
+ {
+  "clip": 89,
+  "phase": 2,
+  "global_idx": 5327,
+  "episode": 13,
+  "frame_in_ep": 240,
+  "prompt": "The SO-100 robot arm lowers the cube into the box and opens the gripper to drop it."
+ },
+ {
+  "clip": 90,
+  "phase": 0,
+  "global_idx": 4726,
+  "episode": 12,
+  "frame_in_ep": 8,
+  "prompt": "A robotic arm approaches a small cube on a tabletop with an open gripper, camera fixed."
+ },
+ {
+  "clip": 91,
+  "phase": 1,
+  "global_idx": 11690,
+  "episode": 30,
+  "frame_in_ep": 259,
+  "prompt": "A robotic arm transports a cube in its closed gripper over the tabletop toward the box."
+ },
+ {
+  "clip": 92,
+  "phase": 2,
+  "global_idx": 3199,
+  "episode": 7,
+  "frame_in_ep": 329,
+  "prompt": "A robotic arm places a cube inside a box and then pulls the gripper back."
+ },
+ {
+  "clip": 93,
+  "phase": 0,
+  "global_idx": 3303,
+  "episode": 8,
+  "frame_in_ep": 82,
+  "prompt": "The robot gripper slowly moves toward the cube, fingers spread open, before grasping."
+ },
+ {
+  "clip": 94,
+  "phase": 1,
+  "global_idx": 9390,
+  "episode": 24,
+  "frame_in_ep": 163,
+  "prompt": "The robot gripper keeps the cube grasped while the arm moves it through the workspace."
+ },
+ {
+  "clip": 95,
+  "phase": 2,
+  "global_idx": 8754,
+  "episode": 22,
+  "frame_in_ep": 289,
+  "prompt": "The robot gripper spreads open and lets go of the cube above the box."
+ },
+ {
+  "clip": 96,
+  "phase": 0,
+  "global_idx": 562,
+  "episode": 1,
+  "frame_in_ep": 108,
+  "prompt": "A robot arm with a gripper moves toward a cube on a table, the gripper is open and not yet holding the cube."
+ },
+ {
+  "clip": 97,
+  "phase": 1,
+  "global_idx": 1137,
+  "episode": 2,
+  "frame_in_ep": 215,
+  "prompt": "A robot arm holds a cube firmly in its gripper and carries it across the table."
+ },
+ {
+  "clip": 98,
+  "phase": 2,
+  "global_idx": 5031,
+  "episode": 12,
+  "frame_in_ep": 313,
+  "prompt": "A robot arm opens its gripper and releases the cube into a box on the table."
+ },
+ {
+  "clip": 99,
+  "phase": 0,
+  "global_idx": 11209,
+  "episode": 29,
+  "frame_in_ep": 152,
+  "prompt": "The SO-100 robot arm reaches down toward the cube on the table with its gripper open."
+ }
+]

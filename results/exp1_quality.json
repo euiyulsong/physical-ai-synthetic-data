@@ -1,0 +1,24 @@
+{
+ "n_synth": 1000,
+ "n_real_ref": 900,
+ "zs_phase_acc": {
+  "synthetic": 0.325,
+  "real": 0.2822222222222222
+ },
+ "prompt_margin": {
+  "synthetic": 0.0007794223492965102,
+  "real": -0.00011281060142209753
+ },
+ "nn_sim_to_real_train": {
+  "synthetic_mean": 0.8641670942306519,
+  "real_mean_leave_one_out": 0.9766137599945068
+ },
+ "temporal_sim": {
+  "synthetic": 0.9446486834685007,
+  "real": 0.9718766882799674
+ },
+ "motion_abs_diff": {
+  "synthetic": 0.03933496607312312,
+  "real": 0.010743203245616261
+ }
+}
